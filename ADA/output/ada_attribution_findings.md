@@ -1,6 +1,6 @@
 # ADA findings: 150.120.110 Source Attribution & IP
 
-Rubric: rubric_final_2026-11-29 (agreed by Cora and Christina; pre-registered before scoring). Generated 2026-11-30T00:22:22+00:00.
+Rubric: rubric_final_2026-11-29 (agreed by Cora and Christina; pre-registered before scoring). Generated 2026-11-30T00:48:43+00:00.
 Levels below are PROPOSED by wording rules from in-scope, verified passages. Final scores come from human review.
 
 ## Proposed rubric level (1-5, citations and evidence)
