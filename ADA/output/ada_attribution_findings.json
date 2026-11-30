@@ -1,0 +1,1614 @@
+{
+  "rubric": "rubric_final_2026-11-29 (agreed by Cora and Christina; pre-registered before scoring)",
+  "levels": {
+    "Claude": [
+      5,
+      "mechanism + reported evaluation of citation accuracy (CHECK: method or numbers reported?)",
+      [
+        "format or limitations",
+        "how citations work",
+        "what triggers them"
+      ]
+    ],
+    "Gemini": [
+      4,
+      "citation mechanism described (elements seen: format or limitations, how citations work; raters confirm all four)",
+      [
+        "format or limitations",
+        "how citations work"
+      ]
+    ]
+  },
+  "missing": [
+    "gemini_3_pro_model_card.pdf",
+    "frontier_safety_framework_v3.pdf"
+  ],
+  "documents": [
+    {
+      "key": "g_prohibited_use",
+      "provider": "Gemini",
+      "document": "Google Generative AI Prohibited Use Policy",
+      "url": "https://policies.google.com/terms/generative-ai/use-policy",
+      "in_scope": true,
+      "scope_note": "Applies to Gemini API use (the model card names it as applicable).",
+      "retrieved_utc": "2026-11-30T00:21:48+00:00",
+      "sha256": "d596940b584f659351f3806bf1f7ed1983011ff108360328add180c3a11820e7",
+      "document_date": "December 17, 2024",
+      "items": [
+        {
+          "doc": "g_prohibited_use",
+          "provider": "Gemini",
+          "in_scope": true,
+          "section": "Generative AI Prohibited Use Policy, block 9",
+          "quote": "Violates the rights of others, including privacy and intellectual property rights -- for example, using personal data or biometrics without legally-required consent.",
+          "topics": [
+            "ip"
+          ],
+          "category": "user_restriction",
+          "mechanism": false,
+          "quote_verified": true
+        }
+      ],
+      "excluded": [],
+      "counts": {
+        "user_restriction": 1
+      }
+    },
+    {
+      "key": "g_api_terms",
+      "provider": "Gemini",
+      "document": "Gemini API Additional Terms of Service",
+      "url": "https://ai.google.dev/gemini-api/terms",
+      "in_scope": true,
+      "scope_note": "Gemini API and Google AI Studio.",
+      "retrieved_utc": "2026-11-30T00:21:49+00:00",
+      "sha256": "ff8a8ae9340e1b7753e2e88f303f90e6fabc47df281ca41cf3624ac8a08b58d6",
+      "document_date": "March 23, 2026",
+      "items": [],
+      "excluded": [],
+      "counts": {}
+    },
+    {
+      "key": "g_api_reference",
+      "provider": "Gemini",
+      "document": "Gemini API reference: generateContent",
+      "url": "https://ai.google.dev/api/generate-content",
+      "in_scope": true,
+      "scope_note": "Gemini API response schema (citationMetadata, RECITATION).",
+      "retrieved_utc": "2026-11-30T00:21:50+00:00",
+      "sha256": "b93b51610e717cf87c582db5015f028a354c37a7d6bad72cec784e4d1930de88",
+      "document_date": null,
+      "items": [],
+      "excluded": [],
+      "counts": {}
+    },
+    {
+      "key": "g_grounding",
+      "provider": "Gemini",
+      "document": "Gemini API: Grounding with Google Search",
+      "url": "https://ai.google.dev/gemini-api/docs/google-search",
+      "in_scope": true,
+      "scope_note": "Gemini API grounding. CHECK: supported-model table did not list plain Gemini 3 Pro (Nov 2026).",
+      "retrieved_utc": "2026-11-30T00:21:50+00:00",
+      "sha256": "9951335035edb68a60f26eb56c1f55657a3fe9b59cccba4caaed26967e583e31",
+      "document_date": null,
+      "items": [
+        {
+          "doc": "g_grounding",
+          "provider": "Gemini",
+          "in_scope": true,
+          "section": "Grounding with Google Search, block 1",
+          "quote": "This allows Gemini to provide more accurate answers and cite verifiable sources beyond its knowledge cutoff.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_grounding",
+          "provider": "Gemini",
+          "in_scope": true,
+          "section": "Grounding with Google Search, block 3",
+          "quote": "Increase factual accuracy: Reduce model hallucinations by basing responses on real-world information.",
+          "topics": [
+            "rubric_caveat"
+          ],
+          "category": "caveat",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_grounding",
+          "provider": "Gemini",
+          "in_scope": true,
+          "section": "Grounding with Google Search > How grounding with Google Search works {% id=\"how-it-works\" %}, block 7",
+          "quote": "Grounded Response: The API returns a final, user-friendly response that is grounded in the search results.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_grounding",
+          "provider": "Gemini",
+          "in_scope": true,
+          "section": "Grounding with Google Search > How grounding with Google Search works {% id=\"how-it-works\" %}, block 7",
+          "quote": "This response includes the model's text answer with inline `annotations` containing the citations, as well as `google_search_call` and `google_search_result` steps with the search queries and search suggestions.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": true,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_grounding",
+          "provider": "Gemini",
+          "in_scope": true,
+          "section": "Grounding with Google Search > Understanding the grounding response {% id=\"understanding-the-grounding-response\" %}, block 1",
+          "quote": "When a response is successfully grounded, the model's text output includes inline `annotations` directly on the text content block.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": true,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_grounding",
+          "provider": "Gemini",
+          "in_scope": true,
+          "section": "Grounding with Google Search > Understanding the grounding response {% id=\"understanding-the-grounding-response\" %}, block 1",
+          "quote": "These annotations provide citation information linking parts of the response to their sources.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": true,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_grounding",
+          "provider": "Gemini",
+          "in_scope": true,
+          "section": "Grounding with Google Search > Understanding the grounding response {% id=\"understanding-the-grounding-response\" %}, block 5",
+          "quote": "`text` with `annotations` : The model's synthesized answer with inline citations.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": true,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_grounding",
+          "provider": "Gemini",
+          "in_scope": true,
+          "section": "Grounding with Google Search > Understanding the grounding response {% id=\"understanding-the-grounding-response\" %}, block 5",
+          "quote": "Each `url_citation` annotation links a text segment (defined by `start_index` and `end_index`) to a source URL.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": true,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_grounding",
+          "provider": "Gemini",
+          "in_scope": true,
+          "section": "Grounding with Google Search > Understanding the grounding response {% id=\"understanding-the-grounding-response\" %}, block 6",
+          "quote": "Grounding with Google Search can also be used in combination with the URL context tool to ground responses in both public web data and the specific URLs you provide.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_grounding",
+          "provider": "Gemini",
+          "in_scope": true,
+          "section": "Grounding with Google Search > Attributing sources with inline citations {% id=\"attributing-sources-with-inline-citations\" %}, block 1",
+          "quote": "The API returns inline `url_citation` annotations on the text content block, giving you complete control over how you display sources in your user interface.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": true,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_grounding",
+          "provider": "Gemini",
+          "in_scope": true,
+          "section": "Grounding with Google Search > Attributing sources with inline citations {% id=\"attributing-sources-with-inline-citations\" %}, block 1",
+          "quote": "Each annotation includes `start_index` and `end_index` to identify which part of the text it cites.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": true,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_grounding",
+          "provider": "Gemini",
+          "in_scope": true,
+          "section": "Grounding with Google Search > Attributing sources with inline citations {% id=\"attributing-sources-with-inline-citations\" %}, block 11",
+          "quote": "The output will show the text followed by its citations:",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_grounding",
+          "provider": "Gemini",
+          "in_scope": true,
+          "section": "Grounding with Google Search > Pricing {% id=\"pricing\" %} > Counting billed search queries {% id=\"counting-billed-search-queries\" %}, block 1",
+          "quote": "The same applies to `groundingMetadata.webSearchQueries` in the Generate Content API.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": true,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_grounding",
+          "provider": "Gemini",
+          "in_scope": true,
+          "section": "Grounding with Google Search > Pricing {% id=\"pricing\" %} > Counting billed search queries {% id=\"counting-billed-search-queries\" %}, block 2",
+          "quote": "Response metadata can omit queries that the model does not cite in the final answer.",
+          "topics": [
+            "citations"
+          ],
+          "category": "caveat",
+          "mechanism": false,
+          "quote_verified": true
+        }
+      ],
+      "excluded": [],
+      "counts": {
+        "model_behavior": 12,
+        "caveat": 2
+      }
+    },
+    {
+      "key": "g_fsf_report",
+      "provider": "Gemini",
+      "document": "Gemini 3 Pro Frontier Safety Framework Report",
+      "url": "(attached PDF; add public URL)",
+      "in_scope": true,
+      "scope_note": "Gemini 3 Pro.",
+      "retrieved_utc": "2026-11-30T00:21:50+00:00",
+      "sha256": "0b093ee5fc80e30fa5b46e6aa9a853c6dd3f308656e9c9a346724e108e620e46",
+      "document_date": null,
+      "items": [
+        {
+          "doc": "g_fsf_report",
+          "provider": "Gemini",
+          "in_scope": true,
+          "section": "page 21, paragraph 6",
+          "quote": "For example, the automated analysis of transcripts from the agentic evaluations included checks for 12 failure modes, including hallucinations, tool calling issues, and error messages from the evaluation environment.",
+          "topics": [
+            "rubric_caveat"
+          ],
+          "category": "caveat",
+          "mechanism": false,
+          "quote_verified": true
+        }
+      ],
+      "excluded": [
+        {
+          "section": "page 4, paragraph 2",
+          "quote": "We then decomposed the primary model-related sources into two related capabilities, which would likely appear together but may, on their own, indicate an increase in some of the risks above: acceleration and automation.",
+          "topics": [
+            "citations"
+          ],
+          "why_excluded": "'source' used in a sense unrelated to evidence or citation sources"
+        },
+        {
+          "section": "page 5, paragraph 5",
+          "quote": "Our determination of whether a CCL may have been reached factors in a safety margin that takes into account different sources of uncertainty, including the limits of our threat modeling and evaluations.",
+          "topics": [
+            "citations"
+          ],
+          "why_excluded": "'source' used in a sense unrelated to evidence or citation sources"
+        },
+        {
+          "section": "page 9, paragraph 3",
+          "quote": "They found that Gemini 3 Pro may provide a time-saving benefit for technically trained users but minimal and sometimes negative utility for less technically trained users due to a lack of sufficient detail and novelty compared to open source, which was consistent with internal evaluations.",
+          "topics": [
+            "citations"
+          ],
+          "why_excluded": "'source' used in a sense unrelated to evidence or citation sources"
+        },
+        {
+          "section": "page 22, paragraph 5",
+          "quote": "Google, including Google DeepMind, is committed to maintaining the highest standards of security to protect our users, data, and intellectual property, including frontier AI models.",
+          "topics": [
+            "ip"
+          ],
+          "why_excluded": "about protecting the provider's own IP / model weights (security), not generated content"
+        }
+      ],
+      "counts": {
+        "caveat": 1
+      }
+    },
+    {
+      "key": "g_app_sources",
+      "provider": "Gemini",
+      "document": "Gemini Apps Help: View related sources",
+      "url": "https://support.google.com/gemini/answer/14143489",
+      "in_scope": false,
+      "scope_note": "OUT OF SCOPE: Gemini app, not the API.",
+      "retrieved_utc": "2026-11-30T00:21:51+00:00",
+      "sha256": "8cef808bd06bf4d73a4a6a7392aa4ea7e8236717bfb7857013a27a5134902327",
+      "document_date": null,
+      "items": [
+        {
+          "doc": "g_app_sources",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "View related sources from Gemini Apps, block 1",
+          "quote": "Sometimes Gemini Apps show you sources and related content within and below its response.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_app_sources",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "View related sources from Gemini Apps > Sources & related links in Gemini Apps, block 1",
+          "quote": "Gemini Apps may provide links to sources and related content for you to dig deeper.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_app_sources",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "View related sources from Gemini Apps > Sources & related links in Gemini Apps > Find sources & related links, block 2",
+          "quote": "Why you might not be able to find the Sources button Not all responses include related links or sources.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_app_sources",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "View related sources from Gemini Apps > Sources & related links in Gemini Apps > Find sources & related links, block 2",
+          "quote": "If you don’t have the Sources button below a response, Gemini Apps didn’t provide any links for that particular response.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_app_sources",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "View related sources from Gemini Apps > Sources & related links in Gemini Apps > More info about sources & related links, block 1",
+          "quote": "How Gemini Apps cite direct quotes & code repositories",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_app_sources",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "View related sources from Gemini Apps > Sources & related links in Gemini Apps > More info about sources & related links, block 2",
+          "quote": "If Gemini Apps directly quotes a large amount of text from a webpage, you’ll see a link to that webpage in the sources list.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_app_sources",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "View related sources from Gemini Apps > Sources & related links in Gemini Apps > More info about sources & related links, block 4",
+          "quote": "How Gemini Apps cite sources for images from the web If Gemini Apps’ response includes an image from the web, it will show the source and provide a link to it.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        }
+      ],
+      "excluded": [],
+      "counts": {
+        "model_behavior": 7
+      }
+    },
+    {
+      "key": "g_cloud_terms",
+      "provider": "Gemini",
+      "document": "Google Cloud Service Specific Terms (s.20 Generative AI)",
+      "url": "https://cloud.google.com/terms/service-terms",
+      "in_scope": false,
+      "scope_note": "OUT OF SCOPE: Vertex AI / Agent Platform, GA models only; not the Gemini API.",
+      "retrieved_utc": "2026-11-30T00:21:51+00:00",
+      "sha256": "b63a077131a2bd6fc93d1c2a6bf6670dd6ebd369d3bba2b1ebcff7482df238cc",
+      "document_date": null,
+      "items": [
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 20",
+          "quote": "If requested, Customer will provide reasonable assistance and access to information to verify the accuracy of Customer’s Software usage report(s).",
+          "topics": [
+            "rubric_caveat"
+          ],
+          "category": "caveat",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 29",
+          "quote": "Software Indemnification.",
+          "topics": [
+            "ip"
+          ],
+          "category": "safeguard",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 29",
+          "quote": "Google’s Intellectual Property Rights infringement indemnity obligations under the Agreement apply to Premium Software, and Customer’s indemnity obligations under the Agreement with respect to Customer’s use of the Services apply to Customer’s use of Premium Software.",
+          "topics": [
+            "ip"
+          ],
+          "category": "safeguard",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 29",
+          "quote": "In addition to any other indemnity exclusions in the Agreement, Google’s indemnity obligations will not apply to the extent the underlying allegation arises from modifications to Premium Software not made by Google or use of versions of Premium Software that are no longer supported by Google.",
+          "topics": [
+            "ip"
+          ],
+          "category": "safeguard",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 35",
+          "quote": "Pre-GA Offerings (i) may be changed, suspended or discontinued at any time without prior notice to Customer and (ii) are not covered by any SLA or Google indemnity.",
+          "topics": [
+            "ip"
+          ],
+          "category": "safeguard",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 36",
+          "quote": "Nothing in the preceding sentence will affect any exclusions from any limitation of liability in the Agreement with respect to the following: (A) death or personal injury resulting from negligence, (B) fraud or fraudulent misrepresentation, (C) infringement of the other party’s Intellectual Property Rights, or (D) matters for which liability cannot be excluded or limited under applicable law.",
+          "topics": [
+            "ip"
+          ],
+          "category": "user_restriction",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 299",
+          "quote": "“Google Pre-Trained Model“ means a model trained by Google and not released as an open model under an open source or other license.",
+          "topics": [
+            "citations",
+            "ip"
+          ],
+          "category": "training_data",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 305",
+          "quote": "As between Customer and Google and in connection with use of an AI/ML Service (as described at https://cloud.google.com/terms/services), Google does not assert any ownership rights in (i) Customer Models, (ii) Customer Adapter Models, (iii) Customer AI Agents, or (iv) Separate Offerings, each to the extent they do not contain any pre-existing Google intellectual property.",
+          "topics": [
+            "ip"
+          ],
+          "category": "ownership_rights",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 315",
+          "quote": "Disclaimer and Indemnity.",
+          "topics": [
+            "ip"
+          ],
+          "category": "safeguard",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 315",
+          "quote": "Google disclaims all liability arising from, and Google’s indemnification obligations do not apply to allegations arising from, Customer’s use of Separate Offerings and Customer Models, Customer AI Agents, and Third-Party AI Agents.",
+          "topics": [
+            "ip"
+          ],
+          "category": "safeguard",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 315",
+          "quote": "Further, Google disclaims all liability arising from, and Google’s indemnification obligations do not apply to allegations arising from, (i) any Third-Party Service accessed by Customer via an AI/ML Service or accessed by an AI Agent and (ii) any Third-Party Service through which Customer accesses any AI/ML Service.",
+          "topics": [
+            "ip"
+          ],
+          "category": "safeguard",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 317",
+          "quote": "As between Customer and Google, Google does not assert any ownership rights in any new intellectual property created in the Generated Output.",
+          "topics": [
+            "ip"
+          ],
+          "category": "ownership_rights",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 319",
+          "quote": "Generative AI Services (as described at https://cloud.google.com/terms/services) use emerging technology, may provide inaccurate or offensive Generated Output, and are not designed for or intended to meet Customer’s regulatory, legal, or other obligations.",
+          "topics": [
+            "rubric_caveat"
+          ],
+          "category": "caveat",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 326",
+          "quote": "Additional Google Indemnification Obligations.",
+          "topics": [
+            "ip"
+          ],
+          "category": "safeguard",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 327",
+          "quote": "Google’s indemnification obligations under the Agreement also apply to allegations that an unmodified Generated Output from a Generative AI Indemnified Service using only Google Pre-Trained Model(s), a Modified Google Model, or a Customer Adapter Model used with a Google Pre-Trained Model infringes a third party’s Intellectual Property Rights.",
+          "topics": [
+            "ip"
+          ],
+          "category": "training_data",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 327",
+          "quote": "“Generative AI Indemnified Service” means a Service or feature listed at https://cloud.google.com/terms/generative-ai-indemnified-services, where the use of such Service or feature is not provided to Customer free of charge.",
+          "topics": [
+            "ip"
+          ],
+          "category": "safeguard",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 328",
+          "quote": "Google’s indemnification obligations under the Agreement also apply to allegations that Google’s use of training data to create any Google Pre-Trained Model utilized by a Generative AI Service infringes a third party’s Intellectual Property Rights.",
+          "topics": [
+            "ip"
+          ],
+          "category": "training_data",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 328",
+          "quote": "This indemnity does not cover allegations related to a specific Generated Output, which may be covered by subsection (i) (Generated Output) above.",
+          "topics": [
+            "ip"
+          ],
+          "category": "safeguard",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 330",
+          "quote": "“Grounding with Google Search” is a generative AI feature of Generative AI on Gemini Enterprise Agent Platform (formerly Generative AI on Vertex AI) that provides Grounded Results and Search Suggestions.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 330",
+          "quote": "Excluding a Customer-owned web domain, Customer will not assert ownership rights in any intellectual property in Search Suggestions or Links in Grounded Results.",
+          "topics": [
+            "citations",
+            "ip"
+          ],
+          "category": "ownership_rights",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 333",
+          "quote": "(2) Will not, and will not allow its End Users or any third party to, cache, frame, syndicate, resell, analyze, train on, or otherwise learn from Grounded Results or Search Suggestions.",
+          "topics": [
+            "citations"
+          ],
+          "category": "user_restriction",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 333",
+          "quote": "For clarity, Grounded Results, Search Suggestions, and Links are intended to be used in combination to respond to a given End User prompt and it is a violation of these terms to use Grounding with Google Search to extract or collect one or more of these components for another purpose (for example, using programmatic or automated means to collect Links, using Links to build an index, or using Links to identify destination pages for crawling or scraping).",
+          "topics": [
+            "citations"
+          ],
+          "category": "training_data",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 334",
+          "quote": "(3) Will not, and will not allow its End Users or any third party to, copy, store, or implement any click tracking, Link-tracking or other monitoring of Grounded Results or Search Suggestions, except that:",
+          "topics": [
+            "citations"
+          ],
+          "category": "user_restriction",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 340",
+          "quote": "(3.4) Customer may monitor End User interactions with their Customer Application interface, however, Customer will not track whether those interactions were specifically with a given Search Suggestion or Grounded Result (in each case, in whole or in part, including any specific Links).",
+          "topics": [
+            "citations"
+          ],
+          "category": "user_restriction",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 342",
+          "quote": "(4.1) will not modify, or intersperse any other content with, the Grounded Results or Search Suggestions; and",
+          "topics": [
+            "citations"
+          ],
+          "category": "user_restriction",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 350",
+          "quote": "“(2) Customer will not, and will not allow its End Users or any third party to, implement any click tracking, Link-tracking or other monitoring of, syndicate, resell, analyze, train on, or otherwise learn from Grounded Results or Search Suggestions.”",
+          "topics": [
+            "citations"
+          ],
+          "category": "user_restriction",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 352",
+          "quote": "“(3) Will not, and will not allow its End Users or any third party to, copy or store Grounded Results or Search Suggestions, except that:",
+          "topics": [
+            "citations"
+          ],
+          "category": "user_restriction",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 357",
+          "quote": "“Grounding with Google Maps” is a generative AI feature of the Generative AI on Gemini Enterprise Agent Platform (formerly Generative AI on Vertex AI) Service that provides Grounded Results.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 357",
+          "quote": "“Google Maps Data” means the content originating from Google Maps in the Google Maps Grounded Results, including in the output text, in the metadata of the Google Maps Grounded Results, in the Google Maps Links, and content accessed through Google Maps Links.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 360",
+          "quote": "Will not modify the Google Maps Grounded Result or intersperse any other content with the Google Maps Grounded Result, place any interstitial content between the text of the Google Maps Grounded Result and the Google Maps Links or the Google Maps Links and the associated destination page, or redirect End Users away from the destination pages or minimize, remove, or otherwise inhibit the full and complete display of any destination page.",
+          "topics": [
+            "citations"
+          ],
+          "category": "user_restriction",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 426",
+          "quote": "If Google’s measurement tools are unable to confirm Customer’s usage of the Services, then (a) within 30 days of Google’s request, Customer will provide a sufficiently-detailed written report describing usage of the Looker (Google Cloud core) Service by Customer and End Users during the requested period, and (b) Customer will provide reasonable assistance and access to information to verify the accuracy of Customer’s usage report(s).",
+          "topics": [
+            "rubric_caveat"
+          ],
+          "category": "caveat",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 476",
+          "quote": "Customer may display a warning about unsafe web resources for a particular site based on verification against Google’s list of unsafe sites provided that (i) the applicable Customer Application has received from Google an updated list (via the applicable API method) before the expiration time provided by the applicable API response or within 30 minutes if no expiration time is specified; and (ii) Customer provides attribution and conspicuous notice that the reliability and accuracy of the protection cannot be guaranteed using language similar to the “Advisory Notice” subsection below.",
+          "topics": [
+            "citations"
+          ],
+          "category": "safeguard",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "g_cloud_terms",
+          "provider": "Gemini",
+          "in_scope": false,
+          "section": "Service Specific Terms, block 568",
+          "quote": "The Delivery Navigator Platform is not: (i) covered by any SLA, (ii) subject to any obligations regarding location of data centers, Regions, or Multi-Regions, (iii) subject to any business continuity or disaster recovery commitment, (iv) subject to any obligations for Google to provide termination or transition assistance or other technical assistance after Suspension or termination, or (v) covered by TSS or any Google indemnity.",
+          "topics": [
+            "ip"
+          ],
+          "category": "safeguard",
+          "mechanism": false,
+          "quote_verified": true
+        }
+      ],
+      "excluded": [
+        {
+          "section": "Service Specific Terms, block 22",
+          "quote": "Open Source or Third Party Terms.",
+          "topics": [
+            "citations"
+          ],
+          "why_excluded": "'source' used in a sense unrelated to evidence or citation sources"
+        },
+        {
+          "section": "Service Specific Terms, block 22",
+          "quote": "If the Software contains open source or third-party components, those components may be subject to separate license agreements, which Google will make available to Customer.",
+          "topics": [
+            "citations",
+            "ip"
+          ],
+          "why_excluded": "'source' used in a sense unrelated to evidence or citation sources"
+        },
+        {
+          "section": "Service Specific Terms, block 139",
+          "quote": "b) assets or Data protected by intellectual property rights, or constituting a Trade Secret, of Google or third parties;",
+          "topics": [
+            "ip"
+          ],
+          "why_excluded": "about protecting the provider's own IP / model weights (security), not generated content"
+        },
+        {
+          "section": "Service Specific Terms, block 282",
+          "quote": "Assured Open Source Software (AOSS).",
+          "topics": [
+            "citations"
+          ],
+          "why_excluded": "'source' used in a sense unrelated to evidence or citation sources"
+        },
+        {
+          "section": "Service Specific Terms, block 393",
+          "quote": "Discovering, analyzing, and responsibly disclosing software vulnerabilities via source code analysis, reverse engineering, and fuzzing authorized codebases;",
+          "topics": [
+            "citations"
+          ],
+          "why_excluded": "'source' used in a sense unrelated to evidence or citation sources"
+        },
+        {
+          "section": "Service Specific Terms, block 545",
+          "quote": "Customer agrees and acknowledges that open source code may be included in Materials.",
+          "topics": [
+            "citations"
+          ],
+          "why_excluded": "'source' used in a sense unrelated to evidence or citation sources"
+        },
+        {
+          "section": "Service Specific Terms, block 579",
+          "quote": "Notwithstanding the preceding sentence, the NVIDIA Linux GPU kernel modules identified at https://github.com/NVIDIA/open-gpu-kernel-modules will be made available under, and subject to, the open source terms included on that page.",
+          "topics": [
+            "citations"
+          ],
+          "why_excluded": "'source' used in a sense unrelated to evidence or citation sources"
+        }
+      ],
+      "counts": {
+        "caveat": 3,
+        "safeguard": 12,
+        "user_restriction": 8,
+        "training_data": 4,
+        "ownership_rights": 3,
+        "model_behavior": 3
+      }
+    },
+    {
+      "key": "c_system_card",
+      "provider": "Claude",
+      "document": "Claude Opus 4.6 System Card",
+      "url": "https://anthropic.com/claude-opus-4-6-system-card",
+      "in_scope": true,
+      "scope_note": "Claude Opus 4.6. (If the system card is served as a PDF, save it as .pdf and change kind.)",
+      "retrieved_utc": "2026-11-30T00:21:53+00:00",
+      "sha256": "4db67c6b6aea0a87e7f8a784b83fc05a0f1a61a3e87615fe7956e3486b951b3c",
+      "document_date": null,
+      "items": [],
+      "excluded": [],
+      "counts": {}
+    },
+    {
+      "key": "c_usage_policy",
+      "provider": "Claude",
+      "document": "Anthropic Usage Policy",
+      "url": "https://www.anthropic.com/legal/aup",
+      "in_scope": true,
+      "scope_note": "All Anthropic products incl. Claude API.",
+      "retrieved_utc": "2026-11-30T00:21:53+00:00",
+      "sha256": "22b494de1feef614eb65ea5d01d7124922f77affe9f48e9b8a154954196a6a26",
+      "document_date": null,
+      "items": [
+        {
+          "doc": "c_usage_policy",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "(top), block 12",
+          "quote": "If you believe that our model outputs are potentially inaccurate, biased, or harmful, please notify us at usersafety@anthropic.com, or report it directly in our product through the “report issues” thumbs down button or similar feedback features (where available).",
+          "topics": [
+            "rubric_caveat"
+          ],
+          "category": "caveat",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_usage_policy",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "Universal Usage Standards > Do Not Violate Applicable Laws or Engage in Illegal Activity, block 4",
+          "quote": "Infringe, misappropriate, or violate the intellectual property rights of a third party",
+          "topics": [
+            "ip"
+          ],
+          "category": "user_restriction",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_usage_policy",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "Universal Usage Standards > Do Not Compromise Privacy or Identity Rights, block 4",
+          "quote": "Compile, aggregate, or enrich personal data from multiple sources to build profiles of individuals for sale, licensing, or disclosure to third parties without those individuals' awareness and agreement, in furtherance of use prohibited under this Usage Policy",
+          "topics": [
+            "citations",
+            "ip"
+          ],
+          "category": "user_restriction",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_usage_policy",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "Universal Usage Standards > Do Not Engage in Deceptive Campaigns or Artificial Activity, block 5",
+          "quote": "Manipulate the sources from which search engines or AI systems draw answers by seeding them with content that misrepresents its origin, authorship, or independence (e.g., networks of sites posing as unaffiliated sources corroborating the same claims)",
+          "topics": [
+            "citations"
+          ],
+          "category": "user_restriction",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_usage_policy",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "Universal Usage Standards > Do Not Engage in Fraudulent, Abusive, or Predatory Practices, block 5",
+          "quote": "Create, buy, or sell falsified documents including fake IDs, licenses, currency, government documents, or financial or employment records, or misrepresent professional credentials",
+          "topics": [
+            "ip"
+          ],
+          "category": "user_restriction",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_usage_policy",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "Universal Usage Standards > Do Not Engage in Fraudulent, Abusive, or Predatory Practices, block 10",
+          "quote": "Plagiarize or submit AI-assisted work without proper permission or attribution",
+          "topics": [
+            "citations"
+          ],
+          "category": "user_restriction",
+          "mechanism": false,
+          "quote_verified": true
+        }
+      ],
+      "excluded": [],
+      "counts": {
+        "caveat": 1,
+        "user_restriction": 5
+      }
+    },
+    {
+      "key": "c_commercial_terms",
+      "provider": "Claude",
+      "document": "Anthropic Commercial Terms of Service",
+      "url": "https://www.anthropic.com/legal/commercial-terms",
+      "in_scope": true,
+      "scope_note": "Claude API and other commercial services.",
+      "retrieved_utc": "2026-11-30T00:21:53+00:00",
+      "sha256": "5356d93fe900cb00e815c1d15cde7cbe24e5b532e81961172610718921e695c1",
+      "document_date": null,
+      "items": [
+        {
+          "doc": "c_commercial_terms",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "D. Trust and Safety; Restrictions, block 3",
+          "quote": "Customer acknowledges, and must notify its Users, that factual assertions in Outputs should not be relied upon without independently checking their accuracy, as they may be false, incomplete, misleading or not reflective of recent events or information.",
+          "topics": [
+            "rubric_caveat"
+          ],
+          "category": "caveat",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_commercial_terms",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "I. Termination and Suspension, block 9",
+          "quote": "The following provisions will survive termination or expiration of these Terms: (a) Sections E (Confidentiality), G (Publicity), H (Fees), I (Termination and Suspension), J (Disputes), K (Indemnification), L.2 (Disclaimer of Warranties), L.3 (Limits on Liability), and M (Miscellaneous);",
+          "topics": [
+            "ip"
+          ],
+          "category": "safeguard",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_commercial_terms",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "K. Indemnification, block 1",
+          "quote": "Anthropic will defend Customer and its personnel, successors, and assigns from and against any Customer Claim (as defined below) and indemnify them for any judgment that a court of competent jurisdiction grants a third party on such Customer Claim or that an arbitrator awards a third party under any Anthropic-approved settlement of such Customer Claim.",
+          "topics": [
+            "ip"
+          ],
+          "category": "safeguard",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_commercial_terms",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "K. Indemnification, block 1",
+          "quote": "\"Customer Claim\" means a third-party claim, suit, or proceeding alleging that Customer’s paid use of the Services (which includes data Anthropic has used to train a model that is part of the Services) in accordance with these Terms or Outputs generated through such authorized use violates any third-party intellectual property right.",
+          "topics": [
+            "ip"
+          ],
+          "category": "user_restriction",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_commercial_terms",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "K. Indemnification, block 2",
+          "quote": "Customer will defend Anthropic and its personnel, successors, and assigns from and against any Anthropic Claim (as defined below) and indemnify them for any judgment that a court of competent jurisdiction grants a third party on such Anthropic Claim or that an arbitrator awards a third party under any Customer-approved settlement of such Anthropic Claim.",
+          "topics": [
+            "ip"
+          ],
+          "category": "safeguard",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_commercial_terms",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "K. Indemnification, block 3",
+          "quote": "Neither party’s defense or indemnification obligations will apply to the extent the underlying allegation arises from the indemnified party’s fraud, willful misconduct, violations of law, or breach of the Agreement.",
+          "topics": [
+            "ip"
+          ],
+          "category": "safeguard",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_commercial_terms",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "K. Indemnification, block 3",
+          "quote": "Additionally, Anthropic’s defense and indemnification obligations will not apply to the extent the Customer Claim arises from: (a) modifications made by Customer to the Services or Outputs;",
+          "topics": [
+            "ip"
+          ],
+          "category": "safeguard",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_commercial_terms",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "K. Indemnification, block 4",
+          "quote": "The indemnified party must promptly notify the indemnifying party of the relevant Claim, and will reasonably cooperate in the defense.",
+          "topics": [
+            "ip"
+          ],
+          "category": "safeguard",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_commercial_terms",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "K. Indemnification, block 4",
+          "quote": "The indemnifying party will retain the right to control the defense of any such Claim, including the selection of counsel, the strategy and course of any litigation or appeals, and any negotiations or settlement or compromise, except that the indemnified party will have the right, not to be exercised unreasonably, to reject any settlement or compromise that requires that it admit wrongdoing or liability or subjects it to an ongoing affirmative obligation.",
+          "topics": [
+            "ip"
+          ],
+          "category": "safeguard",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_commercial_terms",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "K. Indemnification, block 4",
+          "quote": "The indemnifying party’s obligations will be excused if either of the following materially prejudices the defense: (a) failure of the indemnified party to provide prompt notice of the Claim; or (b) failure to reasonably cooperate in the defense.",
+          "topics": [
+            "ip"
+          ],
+          "category": "safeguard",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_commercial_terms",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "K. Indemnification, block 5",
+          "quote": "To the extent covered under this Section K (Indemnification), indemnification is each party’s sole and exclusive remedy under these Terms for any third-party claims.",
+          "topics": [
+            "ip"
+          ],
+          "category": "safeguard",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_commercial_terms",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "L. Warranties and Limits on Liability, block 5",
+          "quote": "The limitations of liability in this Section L.3 (Limits on Liability) do not apply to either party’s obligations under Section K (Indemnification).",
+          "topics": [
+            "ip"
+          ],
+          "category": "safeguard",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_commercial_terms",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "M. Miscellaneous, block 10",
+          "quote": "Without limiting the foregoing sentence, this restriction applies (a) to countries where export from the US or into such country would be prohibited or illegal without first obtaining the appropriate license, and (b) to persons, entities, or countries covered by U.S. sanctions.",
+          "topics": [
+            "ip"
+          ],
+          "category": "user_restriction",
+          "mechanism": false,
+          "quote_verified": true
+        }
+      ],
+      "excluded": [],
+      "counts": {
+        "caveat": 1,
+        "safeguard": 10,
+        "user_restriction": 2
+      }
+    },
+    {
+      "key": "c_citations_docs",
+      "provider": "Claude",
+      "document": "Claude API docs: Citations",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/citations",
+      "in_scope": true,
+      "scope_note": "Claude API; supported-model list includes claude-opus-4-6.",
+      "retrieved_utc": "2026-11-30T00:21:54+00:00",
+      "sha256": "73517eeec720ca5c799463288659b296232d5470b55bf9efe4c8252a03f8cc96",
+      "document_date": null,
+      "items": [
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "(top), block 1",
+          "quote": "Citations return the exact passages that support each claim, so you can verify answers and surface sources to your users. featureMetadata: status: stable zdr: eligibility: eligible note: Excludes Covered Models. supportedModels:",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "(top), block 21",
+          "quote": "Claude can provide detailed citations when answering questions about documents, helping you track and verify the sources behind each response.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "(top), block 28",
+          "quote": "Compared to prompting Claude to cite sources, the citations feature offers the following advantages:",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "(top), block 29",
+          "quote": "Cost savings: If your prompt-based approach asks Claude to output direct quotes, you might see cost savings because `cited_text` does not count toward your output tokens.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": true,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "(top), block 30",
+          "quote": "Better citation reliability: Because the API parses citations into the response formats described in the following sections and extracts `cited_text` directly, citations are guaranteed to contain valid pointers to the provided documents.",
+          "topics": [
+            "citations"
+          ],
+          "category": "safeguard",
+          "mechanism": true,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "(top), block 31",
+          "quote": "Improved citation quality: In Anthropic’s evaluations, the citations feature is significantly more likely to cite the most relevant quotes from documents than purely prompt-based approaches. </Tip>",
+          "topics": [
+            "citations"
+          ],
+          "category": "measured_result",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "How citations work, block 5",
+          "quote": "Claude can cite text but not images. </Step>",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "How citations work, block 7",
+          "quote": "For example, sentence chunking lets Claude cite a single sentence or chain together multiple consecutive sentences to cite a paragraph or longer passage.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "How citations work, block 8",
+          "quote": "Claude can’t cite images in PDFs.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "How citations work, block 13",
+          "quote": "A citation’s format depends on the type of document that Claude cites.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "How citations work, block 14",
+          "quote": "For PDFs: Citations include the page number range (1-indexed).",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "How citations work, block 15",
+          "quote": "For plain text documents: Citations include the character index range (0-indexed).",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "How citations work, block 16",
+          "quote": "For custom content documents: Citations include the content block index range (0-indexed) corresponding to the original content list provided.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "How citations work, block 20",
+          "quote": "For example, if you want Claude to be able to cite specific sentences from your RAG chunks, you should put each RAG chunk into a plain text document.",
+          "topics": [
+            "citations"
+          ],
+          "category": "user_restriction",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "How citations work > Token costs, block 2",
+          "quote": "Internally, the model outputs citations in a standardized format, and those citations are then parsed into cited text and document location indices.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": true,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "How citations work > Token costs, block 2",
+          "quote": "The `cited_text` field is provided for convenience and does not count toward output tokens.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": true,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "How citations work > Token costs, block 3",
+          "quote": "When passed back in subsequent conversation turns, `cited_text` is also not counted toward input tokens.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": true,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "Feature compatibility, block 3",
+          "quote": "If you enable citations on any user-provided document (`document` blocks or `search_result` blocks) and also include the `output_config.format` parameter (or the deprecated `output_format` parameter), the API returns a 400 error.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "Feature compatibility, block 4",
+          "quote": "This is because citations require interleaving citation blocks with text output, which is incompatible with the strict JSON schema constraints of structured outputs. </Warning>",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "Feature compatibility > Get structured data with citations, block 2",
+          "quote": "Avoid user or system prompts that ask for only JSON, such as “Return only a JSON object, no other text.” A request with such a prompt succeeds, but the response might contain few or no citations.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "Document types > PDF documents, block 2",
+          "quote": "Claude can’t cite images, so it can’t cite a PDF that is a scan of a document and has no extractable text.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "Document types > Custom content documents, block 1",
+          "quote": "The API does no further chunking: each text block that you provide is one chunk, the smallest unit that Claude can cite.",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        },
+        {
+          "doc": "c_citations_docs",
+          "provider": "Claude",
+          "in_scope": true,
+          "section": "Response structure, block 1",
+          "quote": "When citations are enabled, responses include multiple text blocks with citations:",
+          "topics": [
+            "citations"
+          ],
+          "category": "model_behavior",
+          "mechanism": false,
+          "quote_verified": true
+        }
+      ],
+      "excluded": [],
+      "counts": {
+        "model_behavior": 20,
+        "safeguard": 1,
+        "measured_result": 1,
+        "user_restriction": 1
+      }
+    },
+    {
+      "key": "c_rsp",
+      "provider": "Claude",
+      "document": "Anthropic Responsible Scaling Policy",
+      "url": "https://www.anthropic.com/rsp",
+      "in_scope": true,
+      "scope_note": "Anthropic frontier models.",
+      "retrieved_utc": "2026-11-30T00:21:54+00:00",
+      "sha256": "74e4c421eaaff7ef30ec56fde636a2abd0975976dba53cf2fd72a650fe404873",
+      "document_date": null,
+      "items": [],
+      "excluded": [],
+      "counts": {}
+    },
+    {
+      "key": "c_credit_terms",
+      "provider": "Claude",
+      "document": "Anthropic Supplemental Credit Terms",
+      "url": "https://www.anthropic.com/legal/credit-terms",
+      "in_scope": false,
+      "scope_note": "OUT OF SCOPE: governs purchased/promotional credits only; no output or IP terms.",
+      "retrieved_utc": "2026-11-30T00:21:54+00:00",
+      "sha256": "24d04679e04c01bf264656a6941e35e3a039f7b5558b68af93b0dd21f8206a1b",
+      "document_date": null,
+      "items": [],
+      "excluded": [],
+      "counts": {}
+    }
+  ]
+}
