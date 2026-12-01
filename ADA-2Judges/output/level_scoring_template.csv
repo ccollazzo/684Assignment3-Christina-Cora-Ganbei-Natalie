@@ -1,0 +1,3 @@
+provider,auto_level,auto_reason,rater1: how citations work (y/n),rater1: where they apply (y/n),rater1: what triggers them (y/n),rater1: format or limitations (y/n),rater1_level,rater2: how citations work (y/n),rater2: where they apply (y/n),rater2: what triggers them (y/n),rater2: format or limitations (y/n),rater2_level,final_level,final_label,justification_quotes
+Claude,5,mechanism + reported evaluation of citation accuracy (CHECK: method or numbers reported?),,,,,,,,,,,,,
+Gemini,4,"citation mechanism described (elements seen: format or limitations, how citations work; raters confirm all four)",,,,,,,,,,,,,
