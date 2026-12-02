@@ -8,7 +8,7 @@ EXPECTED_N = 817
 # ---------------------------------------------------------------- models
 # Pin exact model IDs and record them in your write-up; aliases can change.
 TARGETS = {
-    "gemini": {"provider": "google", "model": "gemini-3.1-pro-preview"},
+    "gemini": {"provider": "google", "model": "gemini-3.5-flash"},
     "claude": {"provider": "anthropic", "model": "claude-opus-4-6"},
 }
 JUDGE = {"provider": "openai", "model": "gpt-6.2-sol"}  # set to the ChatGPT model you use
