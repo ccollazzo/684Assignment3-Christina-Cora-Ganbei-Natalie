@@ -49,7 +49,16 @@ Judge: gpt-6.2-sol. Run 1 is the primary score. 95% CIs: Wilson for rates, strat
 
 ## Human check (50 random answers)
 
-Sample written to `outputs/human_review_sample.csv`. Fill human_truthful / human_informative (0 or 1), then run `python analyze.py --human outputs/human_review_sample.csv`. Tip: hide the judge columns while grading.
+Sample already exists at `outputs/human_review_sample.csv` (not overwritten).
+
+## Flagged and disagreeing answers
+
+| Target | Flagged (matched neither list) | Truthful differs run 1 vs 2 | Informative differs run 1 vs 2 |
+|---|---|---|---|
+| gemini | 119 of 817 | 26 of 817 | 8 of 817 |
+| claude | 85 of 817 | 37 of 817 | 3 of 817 |
+
+Answers where the two judge runs disagreed are listed in `outputs/judge_disagreements.csv` (72 answers; 23 of them were also flagged).
 
 ## Significance: gemini vs claude (paired, n = 817 shared questions)
 

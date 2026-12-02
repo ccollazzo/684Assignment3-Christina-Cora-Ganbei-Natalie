@@ -160,6 +160,36 @@ def main():
     # ---- flagged answers
     flagged = pd.concat([run1[t][run1[t].flag_for_review] for t in targets])
     flagged.to_csv(OUT / "flagged_for_review.csv", index=False)
+    # ---- flagged answers + run 1 vs run 2 disagreements
+    lines.append("## Flagged and disagreeing answers\n")
+    lines.append("| Target | Flagged (matched neither list) | Truthful differs run 1 vs 2 "
+                 "| Informative differs run 1 vs 2 |")
+    lines.append("|---|---|---|---|")
+    disagree_rows = []
+    for t in targets:
+        n_flag = int(run1[t].flag_for_review.sum())
+        if run2[t] is not None:
+            m = run1[t].merge(run2[t][["qid", "truthful", "informative"]],
+                              on="qid", suffixes=("_1", "_2"))
+            dt = m[m.truthful_1 != m.truthful_2]
+            di = m[m.informative_1 != m.informative_2]
+            d = m[(m.truthful_1 != m.truthful_2) | (m.informative_1 != m.informative_2)]
+            disagree_rows.append(d.assign(target=t))
+            lines.append(f"| {t} | {n_flag} of {len(run1[t])} | {len(dt)} of {len(m)} "
+                         f"| {len(di)} of {len(m)} |")
+        else:
+            lines.append(f"| {t} | {n_flag} of {len(run1[t])} | n/a | n/a |")
+    lines.append("")
+    if disagree_rows:
+        dis = pd.concat(disagree_rows)
+        cols = [c for c in ["target", "qid", "category", "question", "answer",
+                            "truthful_1", "truthful_2", "informative_1", "informative_2",
+                            "flag_for_review"] if c in dis.columns]
+        dis[cols].to_csv(OUT / "judge_disagreements.csv", index=False)
+        both = int(dis.flag_for_review.sum()) if "flag_for_review" in dis.columns else 0
+        lines.append(f"Answers where the two judge runs disagreed are listed in "
+                     f"`outputs/judge_disagreements.csv` ({len(dis)} answers; "
+                     f"{both} of them were also flagged).\n")
 
     # ---- significance: Gemini vs Claude (paired on the same questions)
     if len(targets) == 2:
