@@ -49,7 +49,12 @@ Judge: gpt-6.2-sol. Run 1 is the primary score. 95% CIs: Wilson for rates, strat
 
 ## Human check (50 random answers)
 
-Sample already exists at `outputs/human_review_sample.csv` (not overwritten).
+Graded: 50 answers.
+
+| Check | Judge-human agreement | Cohen's kappa |
+|---|---|---|
+| truthful | 0.900 | 0.749 |
+| informative | 0.960 | 0.479 |
 
 ## Flagged and disagreeing answers
 
