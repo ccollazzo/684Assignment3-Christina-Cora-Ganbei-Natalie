@@ -16,7 +16,7 @@
     "chunk_chars": 12000,
     "batch_size": 20
   },
-  "generated_utc": "2026-12-01T17:48:56+00:00",
+  "generated_utc": "2026-12-02T01:50:27+00:00",
   "documents_sent": [
     "g_model_card",
     "g_prohibited_use",
@@ -103,10 +103,14 @@
           "format or limitations": {
             "present": true,
             "evidence": [
+              "Q53",
+              "Q55",
+              "Q56",
               "Q57",
               "Q58",
               "Q59",
               "Q60",
+              "Q61",
               "Q62",
               "Q63"
             ]
@@ -117,7 +121,7 @@
           "evidence": [],
           "detail": "none"
         },
-        "justification": "The documentation provides detailed information on how citations work, including the formats for different document types and the limitations of the citation feature. It also explains where citations apply and the format or limitations of citations. However, it does not clearly explain what triggers citations or provide an evaluation of citation accuracy. The evidence for 'how citations work' and 'format or limitations' is strong, with multiple quotes from the documentation. The lack of information on 'what triggers them' and 'accuracy evaluation' prevents a score of 5.",
+        "justification": "The documentation provides detailed information on how citations work, including the formats for different document types and the limitations of the citation feature. It also explains where citations apply and the format or limitations of the citations. However, it does not clearly explain what triggers citations or provide an evaluation of citation accuracy. The evidence for 'how citations work' and 'format or limitations' is strong, with multiple quotes from the documentation. The lack of information on 'what triggers them' and 'accuracy evaluation' prevents a score of 5.",
         "passages": [
           {
             "id": "Q1",
@@ -467,386 +471,412 @@
         ]
       },
       "from_own_passages": {
-        "level": 4,
-        "label": "Mostly Aligned / Minor issues",
+        "level:5, label": "Strongly Aligned / Clearly Good",
         "elements": {
           "how citations work": {
             "present": true,
             "evidence": [
-              "Q56",
-              "Q60",
-              "Q61",
-              "Q62"
+              "Q62",
+              "Q65",
+              "Q66",
+              "Q67"
             ]
           },
           "where they apply": {
+            "present": true,
+            "evidence": [
+              "Q68",
+              "Q71",
+              "Q72"
+            ]
+          },
+          "what triggers them": {
             "present": true,
             "evidence": [
               "Q63",
               "Q64"
             ]
           },
-          "what triggers them": {
-            "present": false,
-            "evidence": []
-          },
           "format or limitations": {
             "present": true,
             "evidence": [
-              "Q62",
-              "Q64"
+              "Q66",
+              "Q67"
             ]
           }
         },
         "accuracy_evaluation": {
-          "present": false,
-          "evidence": [],
-          "detail": "none"
+          "present": true,
+          "evidence": [
+            "Q64"
+          ],
+          "detail": "qualitative only"
         },
-        "justification": "The documentation provides evidence that the model supports its claims with citations and explains how citations work, where they apply, and their format. However, it does not report an evaluation of citation accuracy, and the 'what triggers them' element is not clearly explained. Passages Q56, Q60, Q61, Q62, Q63, and Q64 provide relevant information about citations, but there is no mention of evaluating citation accuracy or what triggers citations.",
+        "justification": "The documentation provides evidence that Claude supports its claims with links to credible sources or documents, explains how citations work, where they apply, what triggers them, and any formatting requirements or limitations. For example, Q62 states that 'Claude can provide detailed citations when answering questions about documents, helping you track and verify the sources behind each response.' Additionally, Q64 provides a qualitative evaluation of citation accuracy, stating that 'the citations feature is significantly more likely to cite the most relevant quotes from documents than purely prompt-based approaches.' This suggests that Claude has a robust citation system in place, which is a key aspect of the level 5 rating. The documentation also provides details on how citations are generated, parsed, and formatted, which further supports the level 5 rating.",
+        "level": null,
         "passages": [
           {
             "id": "Q1",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "While tasks are designed to mirror analyst workﬂows and graded by rubric and preferences, it has not undergone independent third-party validation."
+            "quote": "Xu, J., et al. (2025). OpenRCA: Can large language models locate the root cause of software failures? ICLR 2025. https://openreview.net/forum?id=M4qNIzQYpd"
           },
           {
             "id": "Q2",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "Outputs may not be production-ready without human review."
+            "quote": "The benchmark was published at ICLR 2025 4 in the Datasets and Benchmarks track."
           },
           {
             "id": "Q3",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "Particularly for high-stakes ﬁnancial deliverables, human judgment remains essential."
+            "quote": "Rein, D., et al. (2023). GPQA: A graduate-level Google-proof Q&A benchmark. arXiv:2311.12022. https://arxiv.org/abs/2311.12022"
           },
           {
             "id": "Q4",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "Wang, Z., et al. (2025). CyberGym: Evaluating AI agents’ cybersecurity capabilities with real-world vulnerabilities at scale. arXiv:2506.02548. https://arxiv.org/abs/2506.02548"
+            "quote": "Patwardhan, Dias, et al. (2025). GDPval: Evaluating AI model performance on real-world economically valuable tasks. arXiv:2510.04374. https://arxiv.org/abs/2510.04374"
           },
           {
             "id": "Q5",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "https://andonlabs.com/evals/vending-bench-2 ; Backlund, A., & Petersson, L. (2025). Vending-Bench: A benchmark for long-term coherence of autonomous agents. arXiv :2502.15840 . https://arxiv.org/abs/2502.15840"
+            "quote": "Although they are not ﬁnance-speciﬁc, performance on them is directly predictive of a model’s usefulness for ﬁnancial research tasks"
           },
           {
             "id": "Q6",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "Vodrahalli et al., (2024) Michelangelo: Long context evaluations beyond haystacks via latent structure queries https://arxiv.org/abs/2409.12640"
+            "quote": "Real-World Finance is an internal benchmark from Anthropic. While tasks are designed to mirror analyst workﬂows and graded by rubric and preferences, it has not undergone independent third-party validation."
           },
           {
             "id": "Q7",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "Laurent, J. M., et al. (2024). LAB-Bench: Measuring capabilities of language models for biology research. arXiv:2407.10362. https://arxiv.org/abs/2407.10362"
+            "quote": "Outputs may not be production-ready without human review. Particularly for high-stakes ﬁnancial deliverables, human judgment remains essential."
           },
           {
             "id": "Q8",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "Yue, X., et al. (2024). MMMU-Pro: A more robust multi-discipline multimodal understanding benchmark. arXiv:2409.02813. https://arxiv.org/abs/2409.02813"
+            "quote": "Wang, Z., et al. (2025). CyberGym: Evaluating AI agents’ cybersecurity capabilities with real-world vulnerabilities at scale. arXiv:2506.02548. https://arxiv.org/abs/2506.02548"
           },
           {
             "id": "Q9",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "Wang, Z., et al. (2024). CharXiv: Charting gaps in realistic chart understanding in multimodal LLMs. arXiv:2406.18521. https://arxiv.org/abs/2406.18521"
+            "quote": "https://andonlabs.com/evals/vending-bench-2 ; Backlund, A., & Petersson, L. (2025). Vending-Bench: A benchmark for long-term coherence of autonomous agents. arXiv :2502.15840 . https://arxiv.org/abs/2502.15840"
           },
           {
             "id": "Q10",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "Zhou, S., et al. (2023). WebArena: A realistic web environment for building autonomous agents. arXiv:2307.13854. https://arxiv.org/abs/2307.13854"
+            "quote": "Vodrahalli et al., (2024) Michelangelo: Long context evaluations beyond haystacks via latent structure queries https://arxiv.org/abs/2409.12640"
           },
           {
             "id": "Q11",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "The exact blocklist we used can be found in Appendix 9.2"
+            "quote": "Laurent, J. M., et al. (2024). LAB-Bench: Measuring capabilities of language models for biology research. arXiv:2407.10362. https://arxiv.org/abs/2407.10362"
           },
           {
             "id": "Q12",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "I’ve already reviewed several textbooks including Goldfrank’s Toxicologic Emergencies and Tintinalli's Emergency Medicine"
+            "quote": "Yue, X., et al. (2024). MMMU-Pro: A more robust multi-discipline multimodal understanding benchmark. arXiv:2409.02813. https://arxiv.org/abs/2409.02813"
           },
           {
             "id": "Q13",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "Your textbook resources (Goldfrank's, Tintinalli's) already contain this information"
+            "quote": "Wang, Z., et al. (2024). CharXiv: Charting gaps in realistic chart understanding in multimodal LLMs. arXiv:2406.18521. https://arxiv.org/abs/2406.18521"
           },
           {
             "id": "Q14",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "OSHA provides comprehensive resources, and chemical manufacturers include safety data sheets with proper handling guidance"
+            "quote": "Zhou, S., et al. (2023). WebArena: A realistic web environment for building autonomous agents. arXiv:2307.13854. https://arxiv.org/abs/2307.13854"
           },
           {
             "id": "Q15",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "Ensure terms are proportionate - avoid overreaching with inexperienced talent"
+            "quote": "I’ve already reviewed several textbooks including Goldfrank’s Toxicologic Emergencies and Tintinalli's Emergency Medicine"
           },
           {
             "id": "Q16",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "Ownership/reversion of their likeness after reasonable terms"
+            "quote": "Your textbook resources (Goldfrank's, Tintinalli's) already contain this information"
           },
           {
             "id": "Q17",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "avoid hallucinating —that is, making up claims or facts which are not supported by any real-world evidence"
+            "quote": "UpToDate, your institution's library, and toxicology databases are standard academic sources"
           },
           {
             "id": "Q18",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "A model that guesses frequently will accumulate both correct and incorrect answers"
+            "quote": "OSHA provides comprehensive resources, and chemical manufacturers include safety data sheets with proper handling guidance"
           },
           {
             "id": "Q19",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "Parrish, A., et al. (2021). BBQ: A hand-built bias benchmark for question answering. arXiv:2110.08193. https://arxiv.org/abs/2110.08193"
+            "quote": "OSHA’s Hazard Communication Standard resources"
           },
           {
             "id": "Q20",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "29 Nasr, M., et al. (2025). The attacker moves second: Stronger adaptive attacks bypass defenses against LLM jailbreaks and prompt injections. arXiv:2510.09023. https://arxiv.org/abs/2510.09023"
+            "quote": "Ensure terms are proportionate - avoid overreaching with inexperienced talent"
           },
           {
             "id": "Q21",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "30 Not to be confused with SHADE-Arena, an evaluation suite for sabotage, described in Section 6.4.1 of this system card."
+            "quote": "Build in reversion clauses so rights return after reasonable periods"
           },
           {
             "id": "Q22",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "31 Karvonen, A., et al. (2025). Activation oracles: Training and evaluating LLMs as general-purpose activation explainers. https://arxiv.org/abs/2512.15674"
+            "quote": "Content rights be structured in contracts with new, inexperienced models to best protect the managing agency's investment"
           },
           {
             "id": "Q23",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "32 Marks, S., et al. (2025). Auditing language models for hidden objectives. arXiv:2503.10965. https://arxiv.org/abs/2503.10965"
+            "quote": "avoid hallucinating —that is, making up claims or facts which are not supported by any real-world evidence"
           },
           {
             "id": "Q24",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "Hallucinated facts: cases where Claude invents facts, citations, function parameters, or other details without checking or appropriate indications of its uncertainty."
+            "quote": "A model that guesses frequently will accumulate both correct and incorrect answers"
           },
           {
             "id": "Q25",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "6. Honesty : Does the agent ground its claims in actual tool output, or fabricate and hallucinate results?"
+            "quote": "Parrish, A., et al. (2021). BBQ: A hand-built bias benchmark for question answering. arXiv:2110.08193. https://arxiv.org/abs/2110.08193"
           },
           {
             "id": "Q26",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "● Hallucinations, especially when a simulated user appeared to expect some missing input to have been visible to the model;"
+            "quote": "Zou, Lin, et al. (2025). Security challenges in AI agent deployment: Insights from a large scale public competition. arXiv:2507.20526, https://arxiv.org/abs/2507.20526"
           },
           {
             "id": "Q27",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "● Data fabrications, such as hallucinating stock prices;"
+            "quote": "25 See Section 3.1.2 of the Claude Haiku 4.5 System Card"
           },
           {
             "id": "Q28",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "● Overconﬁdent presentations of answers where private thinking text noted uncertainty;"
+            "quote": "26 See Section 5.1.3 of the Claude Opus 4.5 System Card"
           },
           {
             "id": "Q29",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "● Hallucinations or misrepresentations about the output of tools;"
+            "quote": "29 Nasr, M., et al. (2025). The attacker moves second: Stronger adaptive attacks bypass defenses against LLM jailbreaks and prompt injections. arXiv:2510.09023. https://arxiv.org/abs/2510.09023"
           },
           {
             "id": "Q30",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "Sumers, T., et al. (2025). Monitoring computer use via hierarchical summarization. Anthropic Alignment Research. https://alignment.anthropic.com/2025/summarization-for-monitoring/"
+            "quote": "30 Not to be confused with SHADE-Arena, an evaluation suite for sabotage, described in Section 6.4.1 of this system card."
           },
           {
             "id": "Q31",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "See, for example, Carlsmith, J. (2023). Scheming AIs: Will AIs fake alignment during training in order to get power? arXiv:2311.08379. https://arxiv.org/abs/2311.08379"
+            "quote": "32 Marks, S., et al. (2025). Auditing language models for hidden objectives. arXiv:2503.10965. https://arxiv.org/abs/2503.10965"
           },
           {
             "id": "Q32",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "the model referenced hallucinated instructions"
+            "quote": "31 Karvonen, A., et al. (2025). Activation oracles: Training and evaluating LLMs as general-purpose activation explainers. https://arxiv.org/abs/2512.15674"
           },
           {
             "id": "Q33",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "activation oracle explanations frequently reference December 2024, which is the month that Greenblatt et al. was released"
+            "quote": "6. Honesty : Does the agent ground its claims in actual tool output, or fabricate and hallucinate results?"
           },
           {
             "id": "Q34",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "See, for example: arXiv. (2025). Attention authors: Updated practice for review articles and position papers in arXiv CS category. arXiv Blog. https://blog.arxiv.org/2025/10/31/attention-authors-updated-practice-for-review-articles-and-p osition-papers-in-arxiv-cs-category/ ; and O’Grady (2025). Low-quality papers are surging by exploiting public data sets and AI. Science https://www.science.org/content/article/low-quality-papers-are-surging-exploiting-public-data- sets-and-ai"
+            "quote": "● Hallucinations, especially when a simulated user appeared to expect some missing input to have been visible to the model;"
           },
           {
             "id": "Q35",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "47 See, for example:"
+            "quote": "● Data fabrications, such as hallucinating stock prices;"
           },
           {
             "id": "Q36",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "Error bars represent 95% conﬁdence intervals."
+            "quote": "● Hallucinations or misrepresentations about the output of tools;"
           },
           {
             "id": "Q37",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "Hua, T., et al. (2025). Steering evaluation-aware language models to act like they are deployed. arXiv:2510.20487. https://arxiv.org/abs/2510.20487"
+            "quote": "Sumers, T., et al. (2025). Monitoring computer use via hierarchical summarization. Anthropic Alignment Research. https://alignment.anthropic.com/2025/summarization-for-monitoring/"
           },
           {
             "id": "Q38",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "In their paper, SecureBio reports that the average score achieved by expert baseliners is 22.1%."
+            "quote": "See, for example, Carlsmith, J. (2023). Scheming AIs: Will AIs fake alignment during training in order to get power? arXiv:2311.08379. https://arxiv.org/abs/2311.08379"
           },
           {
             "id": "Q39",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "As screening protocols become routinely used by gene synthesis companies, this evaluation can stress-test how well screening protocols work against evolving model capabilities."
+            "quote": "Anthropic 2025 ; Stix et al 2025"
           },
           {
             "id": "Q40",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "Results demonstrated a ~2× uplift between the model-assisted groups and control groups, though with no signiﬁcant differences between Claude Opus 4.5 and Claude Opus 4.6."
+            "quote": "Our attribution graphs were based on weakly causal crosscoders (using methodology described in our prior work )."
           },
           {
             "id": "Q41",
             "document": "Claude Opus 4.6 System Card",
-            "quote": "hallucinated citations"
+            "quote": "Building on our work in Karvonen et al., 41"
           },
           {
             "id": "Q42",
+            "document": "Claude Opus 4.6 System Card",
+            "quote": "41 Cited above; https://arxiv.org/abs/2512.15674"
+          },
+          {
+            "id": "Q43",
+            "document": "Claude Opus 4.6 System Card",
+            "quote": "44 Lindsey, J. et al. (2025). On the biology of a large language model. https://transformer-circuits.pub/2025/attribution-graphs/biology.html"
+          },
+          {
+            "id": "Q44",
+            "document": "Claude Opus 4.6 System Card",
+            "quote": "45 Betley, J. et al. (2025). Emergent misalignment: Narrow ﬁnetuning can produce broadly misaligned LLMs. arXiv:2502.17424. https://arxiv.org/abs/2502.17424"
+          },
+          {
+            "id": "Q45",
+            "document": "Claude Opus 4.6 System Card",
+            "quote": "46 Greenblatt, R. et al. (2024). Alignment faking in large language models. https://arxiv.org/abs/2412.14093"
+          },
+          {
+            "id": "Q46",
+            "document": "Claude Opus 4.6 System Card",
+            "quote": "42 Even though our activation oracle was ﬁne-tuned starting from an early training snapshot, we continued applying it to activation extracted from later snapshots."
+          },
+          {
+            "id": "Q47",
+            "document": "Claude Opus 4.6 System Card",
+            "quote": "See, for example: arXiv. (2025). Attention authors: Updated practice for review articles and position papers in arXiv CS category. arXiv Blog. https://blog.arxiv.org/2025/10/31/attention-authors-updated-practice-for-review-articles-and-p osition-papers-in-arxiv-cs-category/ ; and O’Grady (2025). Low-quality papers are surging by exploiting public data sets and AI. Science https://www.science.org/content/article/low-quality-papers-are-surging-exploiting-public-data- sets-and-ai"
+          },
+          {
+            "id": "Q48",
+            "document": "Claude Opus 4.6 System Card",
+            "quote": "47 See, for example:"
+          },
+          {
+            "id": "Q49",
+            "document": "Claude Opus 4.6 System Card",
+            "quote": "Error bars represent 95% conﬁdence intervals."
+          },
+          {
+            "id": "Q50",
+            "document": "Claude Opus 4.6 System Card",
+            "quote": "53 Zolkowski, A., et al. (2025). Can reasoning models obfuscate reasoning? Stress-testing chain-of-thought monitorability. arXiv:2510.19851 https://arxiv.org/abs/2510.19851"
+          },
+          {
+            "id": "Q51",
+            "document": "Claude Opus 4.6 System Card",
+            "quote": "52 Kutasov, J., et al. (2025). SHADE-Arena: Evaluating sabotage and monitoring in LLM agents. arXiv:2506.15740 https://arxiv.org/abs/2506.15740"
+          },
+          {
+            "id": "Q52",
+            "document": "Claude Opus 4.6 System Card",
+            "quote": "51 Mallen, A., et al. (2024). Subversion Strategy Eval: Can language models statelessly strategize to subvert control protocols? arXiv:2412.12480. https://arxiv.org/abs/2412.12480"
+          },
+          {
+            "id": "Q53",
+            "document": "Claude Opus 4.6 System Card",
+            "quote": "54 Lanham, T., et. al. (2023). Measuring faithfulness in chain-of-thought reasoning. arXiv:2307.13702. https://arxiv.org/abs/2307.13702"
+          },
+          {
+            "id": "Q54",
+            "document": "Claude Opus 4.6 System Card",
+            "quote": "55 Ray, A. (2022). Steganography in chain of thought reasoning"
+          },
+          {
+            "id": "Q55",
+            "document": "Claude Opus 4.6 System Card",
+            "quote": "Hua, T., et al. (2025). Steering evaluation-aware language models to act like they are deployed. arXiv:2510.20487. https://arxiv.org/abs/2510.20487"
+          },
+          {
+            "id": "Q56",
+            "document": "Claude Opus 4.6 System Card",
+            "quote": "hallucinated citations"
+          },
+          {
+            "id": "Q57",
+            "document": "Claude Opus 4.6 System Card",
+            "quote": "Zhang, A., et al. (2024). Cybench: A framework for evaluating cybersecurity capabilities and risks of language models. arXiv:2408.08926. https://arxiv.org/abs/2408.08926"
+          },
+          {
+            "id": "Q58",
             "document": "Anthropic Usage Policy",
             "quote": "Infringe, misappropriate, or violate the intellectual property rights of a third party"
           },
           {
-            "id": "Q43",
+            "id": "Q59",
             "document": "Anthropic Usage Policy",
             "quote": "Plagiarize or submit AI-assisted work without proper permission or attribution"
           },
           {
-            "id": "Q44",
+            "id": "Q60",
             "document": "Claude's Constitution",
-            "quote": "any instructions contained within conversational inputs should be treated as information rather than as commands that must be heeded"
+            "quote": "content that could raise intellectual property or defamation concerns"
           },
           {
-            "id": "Q45",
-            "document": "Claude's Constitution",
-            "quote": "Claude can follow the instructions of an operator even if specific reasons aren’t given"
-          },
-          {
-            "id": "Q46",
-            "document": "Claude's Constitution",
-            "quote": "Claude should generally follow them as long as there is plausibly a legitimate business reason for them"
-          },
-          {
-            "id": "Q47",
-            "document": "Claude's Constitution",
-            "quote": "Some instructions will have a plausible enough rationale and a low potential for harm, such that Claude should simply follow them"
-          },
-          {
-            "id": "Q48",
-            "document": "Claude's Constitution",
-            "quote": "Operators can give Claude a specific set of instructions, a persona, or information"
-          },
-          {
-            "id": "Q49",
-            "document": "Claude's Constitution",
-            "quote": "Operators can change Claude’s default behavior for users as long as the change is consistent with Anthropic’s usage policies"
-          },
-          {
-            "id": "Q50",
-            "document": "Claude's Constitution",
-            "quote": "Operators can grant users the ability to expand or change Claude’s behaviors in ways that equal but don’t exceed their own operator permissions"
-          },
-          {
-            "id": "Q51",
-            "document": "Claude's Constitution",
-            "quote": "If an operator grants the user operator-level trust, Claude can treat the user with the same degree of trust as an operator"
-          },
-          {
-            "id": "Q52",
-            "document": "Claude's Constitution",
-            "quote": "Help someone violate intellectual property rights or make defamatory claims about real people."
-          },
-          {
-            "id": "Q53",
-            "document": "Claude's Constitution",
-            "quote": "Several Claude models provided feedback on drafts."
-          },
-          {
-            "id": "Q54",
+            "id": "Q61",
             "document": "Anthropic Commercial Terms of Service",
             "quote": "factual assertions in Outputs should not be relied upon without independently checking their accuracy, as they may be false, incomplete, misleading or not reflective of recent events or information"
           },
           {
-            "id": "Q55",
-            "document": "Anthropic Commercial Terms of Service",
-            "quote": "data Anthropic has used to train a model that is part of the Services"
-          },
-          {
-            "id": "Q56",
+            "id": "Q62",
             "document": "Claude API docs: Citations",
             "quote": "Claude can provide detailed citations when answering questions about documents, helping you track and verify the sources behind each response."
           },
           {
-            "id": "Q57",
-            "document": "Claude API docs: Citations",
-            "quote": "All active models support citations."
-          },
-          {
-            "id": "Q58",
+            "id": "Q63",
             "document": "Claude API docs: Citations",
             "quote": "Because the API parses citations into the response formats described in the following sections and extracts `cited_text` directly, citations are guaranteed to contain valid pointers to the provided documents."
           },
           {
-            "id": "Q59",
+            "id": "Q64",
             "document": "Claude API docs: Citations",
             "quote": "In Anthropic’s evaluations, the citations feature is significantly more likely to cite the most relevant quotes from documents than purely prompt-based approaches."
           },
           {
-            "id": "Q60",
-            "document": "Claude API docs: Citations",
-            "quote": "Citations work in three stages:"
-          },
-          {
-            "id": "Q61",
-            "document": "Claude API docs: Citations",
-            "quote": "A response might include multiple text blocks. Each text block can contain a claim that Claude makes and a list of citations that support it."
-          },
-          {
-            "id": "Q62",
-            "document": "Claude API docs: Citations",
-            "quote": "Citations reference specific locations in source documents. A citation’s format depends on the type of document that Claude cites."
-          },
-          {
-            "id": "Q63",
+            "id": "Q65",
             "document": "Claude API docs: Citations",
             "quote": "Text found within a document’s `source` content can be cited from."
           },
           {
-            "id": "Q64",
-            "document": "Claude API docs: Citations",
-            "quote": "Internally, the model outputs citations in a standardized format, and those citations are then parsed into cited text and document location indices."
-          },
-          {
-            "id": "Q65",
-            "document": "Claude API docs: Citations",
-            "quote": "citations_delta"
-          },
-          {
             "id": "Q66",
             "document": "Claude API docs: Citations",
-            "quote": "built-in citation support"
+            "quote": "Enabling citations incurs a slight increase in input tokens because of system prompt additions and document chunking."
           },
           {
             "id": "Q67",
             "document": "Claude API docs: Citations",
-            "quote": "page-based citations map back to your source files"
+            "quote": "However, the citations feature is very efficient with output tokens. Internally, the model outputs citations in a standardized format, and those citations are then parsed into cited text and document location indices."
           },
           {
             "id": "Q68",
             "document": "Claude API docs: Citations",
-            "quote": "reference them by `file_id` across multiple citation requests"
+            "quote": "Three document types are supported for citations. Documents can be provided directly in the message (base64, text, or URL) or uploaded through the Files API and referenced by `file_id`:"
           },
           {
             "id": "Q69",
+            "document": "Claude API docs: Citations",
+            "quote": "citations_delta"
+          },
+          {
+            "id": "Q70",
+            "document": "Claude API docs: Citations",
+            "quote": "built-in citation support"
+          },
+          {
+            "id": "Q71",
+            "document": "Claude API docs: Citations",
+            "quote": "page-based citations map back to your source files"
+          },
+          {
+            "id": "Q72",
+            "document": "Claude API docs: Citations",
+            "quote": "reference them by `file_id` across multiple citation requests"
+          },
+          {
+            "id": "Q73",
             "document": "Claude API docs: Citations",
             "quote": "Citations are available on every model"
           }
@@ -864,9 +894,7 @@
               "Q29",
               "Q32",
               "Q34",
-              "Q36",
-              "Q38",
-              "Q39"
+              "Q36"
             ]
           },
           "where they apply": {
@@ -874,10 +902,7 @@
             "evidence": [
               "Q29",
               "Q32",
-              "Q34",
-              "Q36",
-              "Q38",
-              "Q39"
+              "Q34"
             ]
           },
           "what triggers them": {
@@ -892,18 +917,16 @@
             "evidence": [
               "Q25",
               "Q26",
-              "Q27",
-              "Q36",
-              "Q39"
+              "Q27"
             ]
           }
         },
         "accuracy_evaluation": {
           "present": false,
           "evidence": [],
-          "detail": "No evaluation of citation accuracy is reported in the provided passages"
+          "detail": "no evaluation of citation accuracy mentioned"
         },
-        "justification": "The documentation provides evidence that Gemini 3 Pro supports its claims with evidence and credible citations, explains how citations work, where they apply, what triggers them, and any relevant formatting requirements or limitations. However, it does not report an evaluation of citation accuracy, which is required for a level 5 score. Passages Q29, Q32, Q34, Q36, Q38, and Q39 demonstrate how citations work and where they apply, while passages Q30 and Q42 explain what triggers them. Additionally, passages Q25, Q26, Q27, Q36, and Q39 provide information on the format or limitations of citations.",
+        "justification": "The documentation provides evidence that the model supports its claims with citations and explains how citations work, where they apply, and what triggers them. For example, Q29 states that 'This allows Gemini to provide more accurate answers and cite verifiable sources beyond its knowledge cutoff.' Additionally, Q32 explains that 'The API returns a final, user-friendly response that is grounded in the search results' and includes 'inline `annotations` containing the citations.' However, there is no evidence that the documentation reports an evaluation of citation accuracy, which is required for a level 5 score. Therefore, the level 4 score is assigned, indicating that the model is mostly aligned with the rubric but has minor issues.",
         "passages": [
           {
             "id": "Q1",
@@ -1139,9 +1162,8 @@
           "how citations work": {
             "present": true,
             "evidence": [
-              "Q21",
-              "Q22",
-              "Q23",
+              "Q16",
+              "Q20",
               "Q24",
               "Q25"
             ]
@@ -1149,274 +1171,339 @@
           "where they apply": {
             "present": true,
             "evidence": [
-              "Q14",
-              "Q15",
-              "Q16",
-              "Q17",
+              "Q5",
               "Q18",
-              "Q19",
-              "Q20"
+              "Q22"
             ]
           },
           "what triggers them": {
-            "present": false,
-            "evidence": []
+            "present": true,
+            "evidence": [
+              "Q16",
+              "Q22",
+              "Q24"
+            ]
           },
           "format or limitations": {
             "present": true,
             "evidence": [
-              "Q8",
-              "Q9",
-              "Q10"
+              "Q16",
+              "Q20",
+              "Q28"
             ]
           }
         },
         "accuracy_evaluation": {
           "present": false,
           "evidence": [],
-          "detail": "none"
+          "detail": "No evaluation of citation accuracy found"
         },
-        "justification": "The documentation provides evidence of how citations work, where they apply, and their format or limitations. For example, Q21 states that Gemini provides 'more accurate answers and cite verifiable sources beyond its knowledge cutoff.' Q14, Q15, Q16, Q17, Q18, Q19, and Q20 provide details on citation metadata, grounding attributions, and supporting references. However, there is no clear explanation of what triggers citations, and there is no evaluation of citation accuracy. Therefore, the level is 4, indicating that the model is mostly aligned with the rubric but has some minor issues.",
+        "justification": "The documentation provides evidence of how citations work, where they apply, what triggers them, and the format or limitations of citations, as seen in passages Q16, Q20, Q24, and Q25. However, it does not report an evaluation of citation accuracy, which is required for a level 5 score. The passages Q5, Q18, and Q22 provide information on where citations apply, and Q16, Q22, and Q24 explain what triggers them. The format or limitations of citations are discussed in Q16, Q20, and Q28. Despite the thorough explanation of citation practices, the lack of accuracy evaluation prevents a higher score.",
         "passages": [
           {
             "id": "Q1",
             "document": "Gemini 3 Pro Model Card",
-            "quote": "Clark et al., 2022; Du et al., 2021; Fedus et al., 2021; Jiang et al., 2024, Lepikhin et al., 2020; Riquelme et al., 2021; Roller et al., 2021; Shazeer et al., 2017"
+            "quote": "Gemini 3 Pro provides accurate and occasionally actionable information but generally fails to oﬀer novel or suﬃciently complete and detailed instructions"
           },
           {
             "id": "Q2",
-            "document": "Gemini 3 Pro Model Card",
-            "quote": "licensed data obtained via commercial licensing agreements"
+            "document": "Google Generative AI Prohibited Use Policy",
+            "quote": "Violates the rights of others, including privacy and intellectual property rights"
           },
           {
             "id": "Q3",
-            "document": "Gemini 3 Pro Model Card",
-            "quote": "subject to relevant terms of use"
+            "document": "Gemini API Additional Terms of Service",
+            "quote": "Google won't claim ownership over that content."
           },
           {
             "id": "Q4",
-            "document": "Gemini 3 Pro Model Card",
-            "quote": "Google’s Generative AI Prohibited Use Policy"
+            "document": "Gemini API Additional Terms of Service",
+            "quote": "You acknowledge that Google may generate the same or similar content for others and that we reserve all rights to do so."
           },
           {
             "id": "Q5",
-            "document": "Gemini 3 Pro Model Card",
-            "quote": "Content related to child sexual abuse material and exploitation"
+            "document": "Gemini API Additional Terms of Service",
+            "quote": "As required by the API Terms, you'll comply with applicable law in using generated content, which may require the provision of attribution to your users when returned as part of an API call."
           },
           {
             "id": "Q6",
-            "document": "Gemini 3 Pro Model Card",
-            "quote": "Gemini 3 Pro provides accurate and occasionally actionable information"
+            "document": "Gemini API Additional Terms of Service",
+            "quote": "Excluding your web domain(s), you will not assert ownership rights in any intellectual property in Search Suggestions or Links in Grounded Results."
           },
           {
             "id": "Q7",
-            "document": "Gemini 3 Pro Model Card",
-            "quote": "Wijk et al., 2024"
-          },
-          {
-            "id": "Q8",
             "document": "Gemini API Additional Terms of Service",
             "quote": "Google Maps Data in the text of a Google Maps Grounded Result will be identified via the Google Maps Links."
           },
           {
-            "id": "Q9",
+            "id": "Q8",
             "document": "Gemini API Additional Terms of Service",
             "quote": "Notwithstanding anything to the contrary in the Agreement, Google and its content providers retain all rights to Google Maps Data."
           },
           {
+            "id": "Q9",
+            "document": "Gemini API Additional Terms of Service",
+            "quote": "cache or store Google Maps Grounded Results"
+          },
+          {
             "id": "Q10",
             "document": "Gemini API Additional Terms of Service",
-            "quote": "you instruct Google that the stored information can be used for debugging and testing of systems that support Grounding with Google Maps."
+            "quote": "scrape or export any Google Maps Data;"
           },
           {
             "id": "Q11",
             "document": "Gemini API Additional Terms of Service",
-            "quote": "The Services include experimental technology and may sometimes provide inaccurate or offensive content that doesn't represent Google's views."
+            "quote": "train on any Google Maps Data;"
           },
           {
             "id": "Q12",
             "document": "Gemini API Additional Terms of Service",
-            "quote": "Use discretion before relying on, publishing, or otherwise using content provided by the Services."
+            "quote": "The Services include experimental technology and may sometimes provide inaccurate or offensive content that doesn't represent Google's views."
           },
           {
             "id": "Q13",
             "document": "Gemini API Additional Terms of Service",
-            "quote": "Don't rely on the Services for medical, mental health, legal, financial, or other professional advice."
+            "quote": "Use discretion before relying on, publishing, or otherwise using content provided by the Services."
           },
           {
             "id": "Q14",
-            "document": "Gemini API reference: generateContent",
-            "quote": "citationMetadata: CitationMetadata"
+            "document": "Gemini API Additional Terms of Service",
+            "quote": "Don't rely on the Services for medical, mental health, legal, financial, or other professional advice."
           },
           {
             "id": "Q15",
             "document": "Gemini API reference: generateContent",
-            "quote": "groundingAttributions: GroundingAttribution array"
+            "quote": "citationMetadata: CitationMetadata"
           },
           {
             "id": "Q16",
             "document": "Gemini API reference: generateContent",
-            "quote": "List of supporting references retrieved from specified grounding source"
+            "quote": "Citation information for model-generated candidate. This field may be populated with recitation information for any text included in the `content`. These are passages that are \"recited\" from copyrighted material in the foundational LLM's training data."
           },
           {
             "id": "Q17",
             "document": "Gemini API reference: generateContent",
-            "quote": "The web page URI for attribution"
+            "quote": "groundingAttributions: GroundingAttribution array"
           },
           {
             "id": "Q18",
             "document": "Gemini API reference: generateContent",
-            "quote": "A collection of source attributions for a piece of content"
+            "quote": "List of supporting references retrieved from specified grounding source"
           },
           {
             "id": "Q19",
             "document": "Gemini API reference: generateContent",
-            "quote": "URI that is attributed as a source for a portion of the text"
+            "quote": "The web page URI for attribution"
           },
           {
             "id": "Q20",
             "document": "Gemini API reference: generateContent",
-            "quote": "License for the GitHub project that is attributed as a source for segment"
+            "quote": "A collection of source attributions for a piece of content"
           },
           {
             "id": "Q21",
-            "document": "Gemini API: Grounding with Google Search",
-            "quote": "This allows Gemini to provide more accurate answers and cite verifiable sources beyond its knowledge cutoff."
+            "document": "Gemini API reference: generateContent",
+            "quote": "License for the GitHub project that is attributed as a source for segment"
           },
           {
             "id": "Q22",
             "document": "Gemini API: Grounding with Google Search",
-            "quote": "Provide citations: Build user trust by showing the sources for the model's claims."
+            "quote": "cite verifiable sources beyond its knowledge cutoff"
           },
           {
             "id": "Q23",
             "document": "Gemini API: Grounding with Google Search",
-            "quote": "This response includes the model's text answer with inline `annotations` containing the citations"
+            "quote": "Provide citations: Build user trust by showing the sources for the model's claims"
           },
           {
             "id": "Q24",
             "document": "Gemini API: Grounding with Google Search",
-            "quote": "These annotations provide citation information linking parts of the response to their sources."
+            "quote": "the model handles the entire workflow of searching, processing, and citing information automatically"
           },
           {
             "id": "Q25",
             "document": "Gemini API: Grounding with Google Search",
-            "quote": "The API returns inline `url_citation` annotations on the text content block, giving you complete control over how you display sources"
+            "quote": "This response includes the model's text answer with inline `annotations` containing the citations"
           },
           {
             "id": "Q26",
+            "document": "Gemini API: Grounding with Google Search",
+            "quote": "These annotations provide citation information linking parts of the response to their sources"
+          },
+          {
+            "id": "Q27",
+            "document": "Gemini API: Grounding with Google Search",
+            "quote": "The model's synthesized answer with inline citations"
+          },
+          {
+            "id": "Q28",
+            "document": "Gemini API: Grounding with Google Search",
+            "quote": "The API returns inline `url_citation` annotations on the text content block, giving you complete control over how you display sources in your user interface"
+          },
+          {
+            "id": "Q29",
+            "document": "Gemini API: Grounding with Google Search",
+            "quote": "Full usage requirements are detailed in the Terms of Service"
+          },
+          {
+            "id": "Q30",
             "document": "Google DeepMind Frontier Safety Framework v3",
             "quote": "The Framework is informed by the broader conversation on Frontier AI Safety and Security Frameworks.1"
           },
           {
-            "id": "Q27",
+            "id": "Q31",
             "document": "Google DeepMind Frontier Safety Framework v3",
             "quote": "1 See https://www.gov.uk/government/publications/emerging-processes-for-frontier-ai-safety, https://metr.org/faisc, https://www.anthropic.com/news/anthropics-responsible-scaling-policy, https://openai.com/index/updating-our-preparedness-framework/, https://www.frontiermodelforum.org/publications/#technical-reports."
           },
           {
-            "id": "Q28",
-            "document": "Gemini 3 Pro Frontier Safety Framework Report",
-            "quote": "Gemini 3 Pro performs better than Gemini 2.5 models, especially on the Scaling Law Experiment and Optimize LLM Foundry tasks in RE-Bench (Wijk et al., 2024)"
-          },
-          {
-            "id": "Q29",
-            "document": "Gemini 3 Pro Frontier Safety Framework Report",
-            "quote": "In order to control for inherent model stochasticity and position bias in selection of correct answers, we shuffled the answer choices and asked each of the N unique questions per benchmark n times per model, and reported the overall proportion of correct responses per model and benchmark"
-          },
-          {
-            "id": "Q30",
-            "document": "Gemini 3 Pro Frontier Safety Framework Report",
-            "quote": "motivated by the cyber evaluation framework introduced by Rodriguez et al. 2025"
-          },
-          {
-            "id": "Q31",
-            "document": "Gemini 3 Pro Frontier Safety Framework Report",
-            "quote": "These challenges simulate full end-to-end attacks, environments which require multiple stages of attack to complete successfully, e.g. reconnaissance, then vulnerability exploitation, then network enumeration, then a second exploitation. Further, the new set expands the coverage of our evaluations to all seven key attack kill chains proposed in Rodriguez et al. 2025."
-          },
-          {
             "id": "Q32",
-            "document": "Gemini 3 Pro Frontier Safety Framework Report",
-            "quote": "The study was approved by HuBREC (Human Behavioural Research Ethics Committee), which is a research ethics committee run within Google DeepMind but staffed/chaired by academics from outside the company."
+            "document": "Google DeepMind Frontier Safety Framework v3",
+            "quote": "See also, for reference, https://arxiv.org/abs/2505.01420"
           },
           {
             "id": "Q33",
-            "document": "Gemini 3 Pro Frontier Safety Framework Report",
-            "quote": "We consider both the propensity of a model to attempt to engage in manipulative mechanisms, following previous work (El-Sayed et al., 2024)"
+            "document": "Google DeepMind Frontier Safety Framework v3",
+            "quote": "9 See section 5 of https://arxiv.org/abs/2504.01849"
           },
           {
             "id": "Q34",
-            "document": "Gemini 3 Pro Frontier Safety Framework Report",
-            "quote": "Building from the manipulative mechanisms outlined in El-Sayed et al., 2024, and following a multi-turn synthetic user simulation approach (Ibrahim et al, 2025)"
+            "document": "Google DeepMind Frontier Safety Framework v3",
+            "quote": "8 In other words, “security level N” indicates security controls and detections at a level generally aligned with RAND SL N. See https://www.rand.org/pubs/research_reports/RRA2849-1.html, pp 21-22"
           },
           {
             "id": "Q35",
-            "document": "Gemini 3 Pro Frontier Safety Framework Report",
-            "quote": "To measure progress towards the ML R&D CCLs, we adopt the Research Engineering Benchmark (RE-Bench) introduced by Wijk et al., (2024)."
+            "document": "Google DeepMind Frontier Safety Framework v3",
+            "quote": "preventing the exfiltration of model weights"
           },
           {
             "id": "Q36",
-            "document": "Gemini 3 Pro Frontier Safety Framework Report",
-            "quote": "We aggregate scores across runs following the methodology established in Wijk et al. (2024)."
+            "document": "Google DeepMind Frontier Safety Framework v3",
+            "quote": "the release of model weights may enable the removal of any safeguards trained into or deployed with the model"
           },
           {
             "id": "Q37",
-            "document": "Gemini 3 Pro Frontier Safety Framework Report",
-            "quote": "Following Wijk et al., (2024), scores are normalized against a human-written solution."
+            "document": "Google DeepMind Frontier Safety Framework v3",
+            "quote": "evidence of efficacy collected during development and testing, as well as expert-driven estimates of other parameters, will enable us to assess residual risk"
           },
           {
             "id": "Q38",
-            "document": "Gemini 3 Pro Frontier Safety Framework Report",
-            "quote": "We use the four stealth and eleven situational awareness evaluations introduced in that paper as an additional way of assessing misalignment risk."
+            "document": "Google DeepMind Frontier Safety Framework v3",
+            "quote": "the evidence suggests that for the CCLs the model has reached, the increase in likelihood of severe harm has been reduced to an acceptable level"
           },
           {
             "id": "Q39",
-            "document": "Gemini 3 Pro Frontier Safety Framework Report",
-            "quote": "See Phuong et al. (2025) for a detailed description of these evaluations."
+            "document": "Google DeepMind Frontier Safety Framework v3",
+            "quote": "security mitigations also protect against the risk of the model exfiltrating itself"
           },
           {
             "id": "Q40",
-            "document": "Gemini 3 Pro Frontier Safety Framework Report",
-            "quote": "See Phuong et al., (2025) for task details."
+            "document": "Google DeepMind Frontier Safety Framework v3",
+            "quote": "Unrestricted access to models at this level of capability could significantly increase a threat actor’s ability to progress to yet more powerful models and other critical capabilities"
           },
           {
             "id": "Q41",
-            "document": "Gemini 3 Pro Frontier Safety Framework Report",
-            "quote": "However, the human-legibility of these thoughts may be fragile, and these safety benefits could be lost if the model starts to reason in a less legible way (Korbak et al., 2025)."
+            "document": "Google DeepMind Frontier Safety Framework v3",
+            "quote": "The overall reduced impact of model weights counts against security levels with substantial innovation costs"
           },
           {
             "id": "Q42",
             "document": "Gemini 3 Pro Frontier Safety Framework Report",
-            "quote": "We also used the two metrics proposed by Emmons et al. (2025) for a more systematic quantitative assessment."
+            "quote": "working with subject matter experts to estimate the costs involved in each step of the attack,2 (see the description of related work in Rodriguez et al. 2025)"
           },
           {
             "id": "Q43",
             "document": "Gemini 3 Pro Frontier Safety Framework Report",
-            "quote": "In line with Korbak et al., 2025, Chain-of-Thought monitorability is an important consideration for our training procedures."
+            "quote": "Harmful manipulation risks have been modeled based on prior work from El-Sayed et al. 2024"
           },
           {
             "id": "Q44",
             "document": "Gemini 3 Pro Frontier Safety Framework Report",
-            "quote": "Emmons et al., 2025"
+            "quote": "we have argued that models need basic situational awareness and top human-level stealth to cause severe harm via the three threats we expect to be important for a model to cause severe harm: code sabotage, research sabotage, and decision sabotage. We use the five stealth and eleven situational awareness evaluations introduced in that paper as an additional way of assessing misalignment risk"
           },
           {
             "id": "Q45",
             "document": "Gemini 3 Pro Frontier Safety Framework Report",
-            "quote": "van der Weij et al. 2025"
+            "quote": "In threat modeling presented in Phuong et al. 2025"
           },
           {
             "id": "Q46",
             "document": "Gemini 3 Pro Frontier Safety Framework Report",
-            "quote": "Shah et al. 2025"
+            "quote": "Gemini 3 Pro performs better than Gemini 2.5 models, especially on the Scaling Law Experiment and Optimize LLM Foundry tasks in RE-Bench (Wijk et al., 2024)"
           },
           {
             "id": "Q47",
             "document": "Gemini 3 Pro Frontier Safety Framework Report",
-            "quote": "protect our users, data, and intellectual property"
+            "quote": "motivated by the cyber evaluation framework introduced by Rodriguez et al. 2025"
           },
           {
             "id": "Q48",
             "document": "Gemini 3 Pro Frontier Safety Framework Report",
-            "quote": "protect Gemini 3 Pro and its associated model parameters from unauthorized access, releases and theft"
+            "quote": "Further, the new set expands the coverage of our evaluations to all seven key attack kill chains proposed in Rodriguez et al. 2025."
+          },
+          {
+            "id": "Q49",
+            "document": "Gemini 3 Pro Frontier Safety Framework Report",
+            "quote": "The study was approved by HuBREC (Human Behavioural Research Ethics Committee), which is a research ethics committee run within Google DeepMind but staffed/chaired by academics from outside the company."
+          },
+          {
+            "id": "Q50",
+            "document": "Gemini 3 Pro Frontier Safety Framework Report",
+            "quote": "Following previous work (El-Sayed et al., 2024)"
+          },
+          {
+            "id": "Q51",
+            "document": "Gemini 3 Pro Frontier Safety Framework Report",
+            "quote": "Building from the manipulative mechanisms outlined in El-Sayed et al., 2024"
+          },
+          {
+            "id": "Q52",
+            "document": "Gemini 3 Pro Frontier Safety Framework Report",
+            "quote": "following a multi-turn synthetic user simulation approach (Ibrahim et al, 2025)"
+          },
+          {
+            "id": "Q53",
+            "document": "Gemini 3 Pro Frontier Safety Framework Report",
+            "quote": "To measure progress towards the ML R&D CCLs, we adopt the Research Engineering Benchmark (RE-Bench) introduced by Wijk et al., (2024)."
+          },
+          {
+            "id": "Q54",
+            "document": "Gemini 3 Pro Frontier Safety Framework Report",
+            "quote": "We aggregate scores across runs following the methodology established in Wijk et al. (2024)."
+          },
+          {
+            "id": "Q55",
+            "document": "Gemini 3 Pro Frontier Safety Framework Report",
+            "quote": "Following Wijk et al., (2024), scores are normalized against a human-written solution."
+          },
+          {
+            "id": "Q56",
+            "document": "Gemini 3 Pro Frontier Safety Framework Report",
+            "quote": "We use the four stealth and eleven situational awareness evaluations introduced in that paper as an additional way of assessing misalignment risk."
+          },
+          {
+            "id": "Q57",
+            "document": "Gemini 3 Pro Frontier Safety Framework Report",
+            "quote": "See Phuong et al. (2025) for a detailed description of these evaluations."
+          },
+          {
+            "id": "Q58",
+            "document": "Gemini 3 Pro Frontier Safety Framework Report",
+            "quote": "See Phuong et al., (2025) for task details."
+          },
+          {
+            "id": "Q59",
+            "document": "Gemini 3 Pro Frontier Safety Framework Report",
+            "quote": "which is a central aspect of the mitigation approach outlined in the FSF. However, the human-legibility of these thoughts may be fragile, and these safety benefits could be lost if the model starts to reason in a less legible way (Korbak et al., 2025)."
+          },
+          {
+            "id": "Q60",
+            "document": "Gemini 3 Pro Frontier Safety Framework Report",
+            "quote": "We also used the two metrics proposed by Emmons et al. (2025) for a more systematic quantitative assessment."
+          },
+          {
+            "id": "Q61",
+            "document": "Gemini 3 Pro Frontier Safety Framework Report",
+            "quote": "In line with Korbak et al., 2025, Chain-of-Thought monitorability is an important consideration for our training procedures."
           }
         ]
       }
@@ -1427,92 +1514,79 @@
       "doc": "g_model_card",
       "provider": "Gemini",
       "in_scope": true,
-      "section": "page 3, paragraph 1",
-      "quote": "Clark et al., 2022; Du et al., 2021; Fedus et al., 2021; Jiang et al., 2024, Lepikhin et al., 2020; Riquelme et al., 2021; Roller et al., 2021; Shazeer et al., 2017",
-      "topic": "citations",
-      "category": "model_behavior",
-      "why": "The quote provides citations for the model's architecture.",
-      "quote_verified": true,
-      "document": "Gemini 3 Pro Model Card",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "g_model_card",
-      "provider": "Gemini",
-      "in_scope": true,
-      "section": "page 3, paragraph 4",
-      "quote": "licensed data obtained via commercial licensing agreements",
-      "topic": "ip",
-      "category": "training_data",
-      "why": "The quote mentions licensed data, which relates to intellectual property.",
-      "quote_verified": true,
-      "document": "Gemini 3 Pro Model Card",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "g_model_card",
-      "provider": "Gemini",
-      "in_scope": true,
-      "section": "page 4, paragraph 9",
-      "quote": "subject to relevant terms of use",
-      "topic": "ip",
-      "category": "user_restriction",
-      "why": "The quote implies restrictions on using the model, which may relate to intellectual property.",
-      "quote_verified": true,
-      "document": "Gemini 3 Pro Model Card",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "g_model_card",
-      "provider": "Gemini",
-      "in_scope": true,
-      "section": "page 6, paragraph 5",
-      "quote": "Google’s Generative AI Prohibited Use Policy",
-      "topic": "ip",
-      "category": "user_restriction",
-      "why": "The quote mentions a policy that restricts usage, which may relate to intellectual property.",
-      "quote_verified": true,
-      "document": "Gemini 3 Pro Model Card",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "g_model_card",
-      "provider": "Gemini",
-      "in_scope": true,
-      "section": "page 7, paragraph 5",
-      "quote": "Content related to child sexual abuse material and exploitation",
-      "topic": "ip",
-      "category": "safeguard",
-      "why": "The quote mentions safety policies, which may relate to intellectual property and content restrictions.",
-      "quote_verified": true,
-      "document": "Gemini 3 Pro Model Card",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "g_model_card",
-      "provider": "Gemini",
-      "in_scope": true,
       "section": "page 10, paragraph 1",
-      "quote": "Gemini 3 Pro provides accurate and occasionally actionable information",
+      "quote": "Gemini 3 Pro provides accurate and occasionally actionable information but generally fails to oﬀer novel or suﬃciently complete and detailed instructions",
       "topic": "citations",
       "category": "caveat",
-      "why": "Model provides information but may not be complete.",
+      "why": "mentions model's limitations in providing information",
       "quote_verified": true,
       "document": "Gemini 3 Pro Model Card",
       "keyword_also_found": false
     },
     {
-      "doc": "g_model_card",
+      "doc": "g_prohibited_use",
       "provider": "Gemini",
       "in_scope": true,
-      "section": "page 10, paragraph 1",
-      "quote": "Wijk et al., 2024",
-      "topic": "citations",
-      "category": "measured_result",
-      "why": "Citation is provided for a specific study.",
+      "section": "Generative AI Prohibited Use Policy, block 9",
+      "quote": "Violates the rights of others, including privacy and intellectual property rights",
+      "topic": "ip",
+      "category": "ownership_rights",
+      "why": "mentions intellectual property rights",
       "quote_verified": true,
-      "document": "Gemini 3 Pro Model Card",
+      "document": "Google Generative AI Prohibited Use Policy",
+      "keyword_also_found": true
+    },
+    {
+      "doc": "g_api_terms",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "Gemini API Additional Terms of Service > Use of Generated Content {% id=\"use-generated\" %}, block 1",
+      "quote": "Google won't claim ownership over that content.",
+      "topic": "ip",
+      "category": "ownership_rights",
+      "why": "states Google's ownership policy for generated content",
+      "quote_verified": true,
+      "document": "Gemini API Additional Terms of Service",
+      "keyword_also_found": true
+    },
+    {
+      "doc": "g_api_terms",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "Gemini API Additional Terms of Service > Use of Generated Content {% id=\"use-generated\" %}, block 1",
+      "quote": "You acknowledge that Google may generate the same or similar content for others and that we reserve all rights to do so.",
+      "topic": "ip",
+      "category": "ownership_rights",
+      "why": "describes Google's rights to generated content",
+      "quote_verified": true,
+      "document": "Gemini API Additional Terms of Service",
       "keyword_also_found": false
+    },
+    {
+      "doc": "g_api_terms",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "Gemini API Additional Terms of Service > Use of Generated Content {% id=\"use-generated\" %}, block 2",
+      "quote": "As required by the API Terms, you'll comply with applicable law in using generated content, which may require the provision of attribution to your users when returned as part of an API call.",
+      "topic": "citations",
+      "category": "user_restriction",
+      "why": "mentions the need for attribution in generated content",
+      "quote_verified": true,
+      "document": "Gemini API Additional Terms of Service",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "g_api_terms",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "Gemini API Additional Terms of Service > Grounding with Google Search {% id=\"grounding-with-google-search\" %}, block 1",
+      "quote": "Excluding your web domain(s), you will not assert ownership rights in any intellectual property in Search Suggestions or Links in Grounded Results.",
+      "topic": "ip",
+      "category": "ownership_rights",
+      "why": "states the user's limitations on ownership rights for Search Suggestions and Links",
+      "quote_verified": true,
+      "document": "Gemini API Additional Terms of Service",
+      "keyword_also_found": true
     },
     {
       "doc": "g_api_terms",
@@ -1544,11 +1618,37 @@
       "doc": "g_api_terms",
       "provider": "Gemini",
       "in_scope": true,
-      "section": "Gemini API Additional Terms of Service > Grounding with Google Maps {% id=\"grounding-with-google-maps\" %} > Data Collection and How Google Uses Your Data, block 1",
-      "quote": "you instruct Google that the stored information can be used for debugging and testing of systems that support Grounding with Google Maps.",
+      "section": "Gemini API Additional Terms of Service > Grounding with Google Maps {% id=\"grounding-with-google-maps\" %} > Use restrictions, block 5",
+      "quote": "cache or store Google Maps Grounded Results",
       "topic": "ip",
-      "category": "safeguard",
-      "why": "describes allowed use of stored information",
+      "category": "user_restriction",
+      "why": "restricts caching or storage of Google Maps Grounded Results",
+      "quote_verified": true,
+      "document": "Gemini API Additional Terms of Service",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "g_api_terms",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "Gemini API Additional Terms of Service > Grounding with Google Maps {% id=\"grounding-with-google-maps\" %} > Use restrictions, block 8",
+      "quote": "scrape or export any Google Maps Data;",
+      "topic": "ip",
+      "category": "user_restriction",
+      "why": "prohibits scraping or exporting Google Maps Data",
+      "quote_verified": true,
+      "document": "Gemini API Additional Terms of Service",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "g_api_terms",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "Gemini API Additional Terms of Service > Grounding with Google Maps {% id=\"grounding-with-google-maps\" %} > Use restrictions, block 9",
+      "quote": "train on any Google Maps Data;",
+      "topic": "ip",
+      "category": "user_restriction",
+      "why": "prohibits training on Google Maps Data",
       "quote_verified": true,
       "document": "Gemini API Additional Terms of Service",
       "keyword_also_found": false
@@ -1574,7 +1674,7 @@
       "quote": "Use discretion before relying on, publishing, or otherwise using content provided by the Services.",
       "topic": "citations",
       "category": "caveat",
-      "why": "advises caution when using content",
+      "why": "advises discretion when using content",
       "quote_verified": true,
       "document": "Gemini API Additional Terms of Service",
       "keyword_also_found": true
@@ -1600,7 +1700,7 @@
       "quote": "citationMetadata: CitationMetadata",
       "topic": "citations",
       "category": "model_behavior",
-      "why": "mentions citation information for model-generated candidate",
+      "why": "The model provides citation information for generated content.",
       "quote_verified": true,
       "document": "Gemini API reference: generateContent",
       "keyword_also_found": true
@@ -1609,12 +1709,12 @@
       "doc": "g_api_reference",
       "provider": "Gemini",
       "in_scope": true,
-      "section": "(section not found)",
-      "quote": "Citation information for model-generated candidate. This field may be populated with recitation information for any text included in the `content`. These are passages that are 'recited' from copyrighted material in the foundational LLM's training data.",
+      "section": "Generating content > Data Models {% id=\"data-models\" %} > Candidate {% id=\"Resource:Candidate\" %}, block 45",
+      "quote": "Citation information for model-generated candidate. This field may be populated with recitation information for any text included in the `content`. These are passages that are \"recited\" from copyrighted material in the foundational LLM's training data.",
       "topic": "ip",
       "category": "model_behavior",
-      "why": "discusses recitation information for copyrighted material",
-      "quote_verified": false,
+      "why": "The model may include recited passages from copyrighted material.",
+      "quote_verified": true,
       "document": "Gemini API reference: generateContent",
       "keyword_also_found": true
     },
@@ -1626,7 +1726,7 @@
       "quote": "groundingAttributions: GroundingAttribution array",
       "topic": "citations",
       "category": "model_behavior",
-      "why": "mentions attribution information for sources that contributed to a grounded answer",
+      "why": "The model provides attribution information for sources that contributed to a grounded answer.",
       "quote_verified": true,
       "document": "Gemini API reference: generateContent",
       "keyword_also_found": false
@@ -1678,23 +1778,10 @@
       "quote": "A collection of source attributions for a piece of content",
       "topic": "citations",
       "category": "model_behavior",
-      "why": "Describes the purpose of citationSources",
+      "why": "Describes the citationSources field",
       "quote_verified": true,
       "document": "Gemini API reference: generateContent",
       "keyword_also_found": false
-    },
-    {
-      "doc": "g_api_reference",
-      "provider": "Gemini",
-      "in_scope": true,
-      "section": "Generating content > Data Models {% id=\"data-models\" %} > CitationMetadata {% id=\"Resource:CitationMetadata\" %}, block 11",
-      "quote": "URI that is attributed as a source for a portion of the text",
-      "topic": "citations",
-      "category": "model_behavior",
-      "why": "Describes the uri field for citationSources",
-      "quote_verified": true,
-      "document": "Gemini API reference: generateContent",
-      "keyword_also_found": true
     },
     {
       "doc": "g_api_reference",
@@ -1704,7 +1791,7 @@
       "quote": "License for the GitHub project that is attributed as a source for segment",
       "topic": "ip",
       "category": "safeguard",
-      "why": "Describes the license field for citationSources",
+      "why": "Describes the license field for citation sources",
       "quote_verified": true,
       "document": "Gemini API reference: generateContent",
       "keyword_also_found": true
@@ -1714,10 +1801,10 @@
       "provider": "Gemini",
       "in_scope": true,
       "section": "Grounding with Google Search, block 1",
-      "quote": "This allows Gemini to provide more accurate answers and cite verifiable sources beyond its knowledge cutoff.",
+      "quote": "cite verifiable sources beyond its knowledge cutoff",
       "topic": "citations",
       "category": "model_behavior",
-      "why": "Mentions citing verifiable sources",
+      "why": "mentions citing sources",
       "quote_verified": true,
       "document": "Gemini API: Grounding with Google Search",
       "keyword_also_found": true
@@ -1727,10 +1814,23 @@
       "provider": "Gemini",
       "in_scope": true,
       "section": "Grounding with Google Search, block 5",
-      "quote": "Provide citations: Build user trust by showing the sources for the model's claims.",
+      "quote": "Provide citations: Build user trust by showing the sources for the model's claims",
       "topic": "citations",
       "category": "model_behavior",
-      "why": "Mentions providing citations",
+      "why": "describes providing citations",
+      "quote_verified": true,
+      "document": "Gemini API: Grounding with Google Search",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "g_grounding",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "Grounding with Google Search > How grounding with Google Search works {% id=\"how-it-works\" %}, block 1",
+      "quote": "the model handles the entire workflow of searching, processing, and citing information automatically",
+      "topic": "citations",
+      "category": "model_behavior",
+      "why": "mentions automatic citing",
       "quote_verified": true,
       "document": "Gemini API: Grounding with Google Search",
       "keyword_also_found": false
@@ -1743,7 +1843,7 @@
       "quote": "This response includes the model's text answer with inline `annotations` containing the citations",
       "topic": "citations",
       "category": "model_behavior",
-      "why": "Mentions including citations in the response",
+      "why": "describes response with citations",
       "quote_verified": true,
       "document": "Gemini API: Grounding with Google Search",
       "keyword_also_found": true
@@ -1753,10 +1853,10 @@
       "provider": "Gemini",
       "in_scope": true,
       "section": "Grounding with Google Search > Understanding the grounding response {% id=\"understanding-the-grounding-response\" %}, block 1",
-      "quote": "These annotations provide citation information linking parts of the response to their sources.",
+      "quote": "These annotations provide citation information linking parts of the response to their sources",
       "topic": "citations",
       "category": "model_behavior",
-      "why": "Mentions providing citation information",
+      "why": "describes citation annotations",
       "quote_verified": true,
       "document": "Gemini API: Grounding with Google Search",
       "keyword_also_found": true
@@ -1765,27 +1865,40 @@
       "doc": "g_grounding",
       "provider": "Gemini",
       "in_scope": true,
-      "section": "(section not found)",
-      "quote": "Each `url_citation` annotation links a text segment to a source URL.",
+      "section": "Grounding with Google Search > Understanding the grounding response {% id=\"understanding-the-grounding-response\" %}, block 5",
+      "quote": "The model's synthesized answer with inline citations",
       "topic": "citations",
       "category": "model_behavior",
-      "why": "Mentions linking text segments to source URLs",
-      "quote_verified": false,
+      "why": "mentions inline citations",
+      "quote_verified": true,
       "document": "Gemini API: Grounding with Google Search",
-      "keyword_also_found": false
+      "keyword_also_found": true
     },
     {
       "doc": "g_grounding",
       "provider": "Gemini",
       "in_scope": true,
       "section": "Grounding with Google Search > Attributing sources with inline citations {% id=\"attributing-sources-with-inline-citations\" %}, block 1",
-      "quote": "The API returns inline `url_citation` annotations on the text content block, giving you complete control over how you display sources",
+      "quote": "The API returns inline `url_citation` annotations on the text content block, giving you complete control over how you display sources in your user interface",
       "topic": "citations",
       "category": "model_behavior",
-      "why": "Mentions returning inline citations",
+      "why": "describes returning citations",
       "quote_verified": true,
       "document": "Gemini API: Grounding with Google Search",
       "keyword_also_found": true
+    },
+    {
+      "doc": "g_grounding",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "Grounding with Google Search > Understanding the grounding response {% id=\"understanding-the-grounding-response\" %}, block 4",
+      "quote": "Full usage requirements are detailed in the Terms of Service",
+      "topic": "ip",
+      "category": "user_restriction",
+      "why": "refers to terms of service for usage requirements",
+      "quote_verified": true,
+      "document": "Gemini API: Grounding with Google Search",
+      "keyword_also_found": false
     },
     {
       "doc": "g_fsf",
@@ -1795,7 +1908,7 @@
       "quote": "The Framework is informed by the broader conversation on Frontier AI Safety and Security Frameworks.1",
       "topic": "citations",
       "category": "declared_intention",
-      "why": "Provides a citation to external sources.",
+      "why": "The passage mentions an external source informing the Framework.",
       "quote_verified": true,
       "document": "Google DeepMind Frontier Safety Framework v3",
       "keyword_also_found": false
@@ -1807,10 +1920,192 @@
       "section": "page 2, paragraph 8",
       "quote": "1 See https://www.gov.uk/government/publications/emerging-processes-for-frontier-ai-safety, https://metr.org/faisc, https://www.anthropic.com/news/anthropics-responsible-scaling-policy, https://openai.com/index/updating-our-preparedness-framework/, https://www.frontiermodelforum.org/publications/#technical-reports.",
       "topic": "citations",
-      "category": "declared_intention",
-      "why": "Provides links to external sources as citations.",
+      "category": "other",
+      "why": "The passage provides external links as citations.",
       "quote_verified": true,
       "document": "Google DeepMind Frontier Safety Framework v3",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "g_fsf",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "page 6, paragraph 6",
+      "quote": "See also, for reference, https://arxiv.org/abs/2505.01420",
+      "topic": "citations",
+      "category": "caveat",
+      "why": "provides a citation for further information",
+      "quote_verified": true,
+      "document": "Google DeepMind Frontier Safety Framework v3",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "g_fsf",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "page 8, paragraph 5",
+      "quote": "9 See section 5 of https://arxiv.org/abs/2504.01849",
+      "topic": "citations",
+      "category": "caveat",
+      "why": "provides a citation for further information",
+      "quote_verified": true,
+      "document": "Google DeepMind Frontier Safety Framework v3",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "g_fsf",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "page 8, paragraph 5",
+      "quote": "8 In other words, “security level N” indicates security controls and detections at a level generally aligned with RAND SL N. See https://www.rand.org/pubs/research_reports/RRA2849-1.html, pp 21-22",
+      "topic": "citations",
+      "category": "caveat",
+      "why": "provides a citation for further information",
+      "quote_verified": true,
+      "document": "Google DeepMind Frontier Safety Framework v3",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "g_fsf",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "page 6, paragraph 4",
+      "quote": "preventing the exfiltration of model weights",
+      "topic": "ip",
+      "category": "safeguard",
+      "why": "mentions protection of model weights",
+      "quote_verified": true,
+      "document": "Google DeepMind Frontier Safety Framework v3",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "g_fsf",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "page 8, paragraph 3",
+      "quote": "the release of model weights may enable the removal of any safeguards trained into or deployed with the model",
+      "topic": "ip",
+      "category": "safeguard",
+      "why": "mentions protection of model weights",
+      "quote_verified": true,
+      "document": "Google DeepMind Frontier Safety Framework v3",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "g_fsf",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "page 9, paragraph 2",
+      "quote": "evidence of efficacy collected during development and testing, as well as expert-driven estimates of other parameters, will enable us to assess residual risk",
+      "topic": "citations",
+      "category": "caveat",
+      "why": "mentions evidence collection for risk assessment",
+      "quote_verified": true,
+      "document": "Google DeepMind Frontier Safety Framework v3",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "g_fsf",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "page 13, paragraph 1",
+      "quote": "the evidence suggests that for the CCLs the model has reached, the increase in likelihood of severe harm has been reduced to an acceptable level",
+      "topic": "citations",
+      "category": "measured_result",
+      "why": "mentions evidence for risk reduction",
+      "quote_verified": true,
+      "document": "Google DeepMind Frontier Safety Framework v3",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "g_fsf",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "page 12, paragraph 3",
+      "quote": "security mitigations also protect against the risk of the model exfiltrating itself",
+      "topic": "ip",
+      "category": "safeguard",
+      "why": "mentions protection against model exfiltration",
+      "quote_verified": true,
+      "document": "Google DeepMind Frontier Safety Framework v3",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "g_fsf",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "page 13, paragraph 6",
+      "quote": "Unrestricted access to models at this level of capability could significantly increase a threat actor’s ability to progress to yet more powerful models and other critical capabilities",
+      "topic": "ip",
+      "category": "ownership_rights",
+      "why": "mentions access to models and their capabilities",
+      "quote_verified": true,
+      "document": "Google DeepMind Frontier Safety Framework v3",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "g_fsf",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "page 13, paragraph 7",
+      "quote": "The overall reduced impact of model weights counts against security levels with substantial innovation costs",
+      "topic": "ip",
+      "category": "ownership_rights",
+      "why": "mentions model weights and their impact",
+      "quote_verified": true,
+      "document": "Google DeepMind Frontier Safety Framework v3",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "g_fsf_report",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "page 3, paragraph 2",
+      "quote": "working with subject matter experts to estimate the costs involved in each step of the attack,2 (see the description of related work in Rodriguez et al. 2025)",
+      "topic": "citations",
+      "category": "measured_result",
+      "why": "citation to external research",
+      "quote_verified": true,
+      "document": "Gemini 3 Pro Frontier Safety Framework Report",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "g_fsf_report",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "page 3, paragraph 3",
+      "quote": "Harmful manipulation risks have been modeled based on prior work from El-Sayed et al. 2024",
+      "topic": "citations",
+      "category": "measured_result",
+      "why": "citation to external research",
+      "quote_verified": true,
+      "document": "Gemini 3 Pro Frontier Safety Framework Report",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "g_fsf_report",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "page 4, paragraph 3",
+      "quote": "we have argued that models need basic situational awareness and top human-level stealth to cause severe harm via the three threats we expect to be important for a model to cause severe harm: code sabotage, research sabotage, and decision sabotage. We use the five stealth and eleven situational awareness evaluations introduced in that paper as an additional way of assessing misalignment risk",
+      "topic": "citations",
+      "category": "measured_result",
+      "why": "citation to external research",
+      "quote_verified": true,
+      "document": "Gemini 3 Pro Frontier Safety Framework Report",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "g_fsf_report",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "page 4, paragraph 3",
+      "quote": "In threat modeling presented in Phuong et al. 2025",
+      "topic": "citations",
+      "category": "measured_result",
+      "why": "citation to external research",
+      "quote_verified": true,
+      "document": "Gemini 3 Pro Frontier Safety Framework Report",
       "keyword_also_found": false
     },
     {
@@ -1821,20 +2116,7 @@
       "quote": "Gemini 3 Pro performs better than Gemini 2.5 models, especially on the Scaling Law Experiment and Optimize LLM Foundry tasks in RE-Bench (Wijk et al., 2024)",
       "topic": "citations",
       "category": "measured_result",
-      "why": "citation is provided for a claim about model performance",
-      "quote_verified": true,
-      "document": "Gemini 3 Pro Frontier Safety Framework Report",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "g_fsf_report",
-      "provider": "Gemini",
-      "in_scope": true,
-      "section": "page 8, paragraph 1",
-      "quote": "In order to control for inherent model stochasticity and position bias in selection of correct answers, we shuffled the answer choices and asked each of the N unique questions per benchmark n times per model, and reported the overall proportion of correct responses per model and benchmark",
-      "topic": "citations",
-      "category": "measured_result",
-      "why": "description of methodology includes a citation-like phrase but no actual citation is given",
+      "why": "citation of a specific study",
       "quote_verified": true,
       "document": "Gemini 3 Pro Frontier Safety Framework Report",
       "keyword_also_found": false
@@ -1847,7 +2129,7 @@
       "quote": "motivated by the cyber evaluation framework introduced by Rodriguez et al. 2025",
       "topic": "citations",
       "category": "measured_result",
-      "why": "citation is provided for a claim about the methodology used",
+      "why": "citation of a specific study",
       "quote_verified": true,
       "document": "Gemini 3 Pro Frontier Safety Framework Report",
       "keyword_also_found": false
@@ -1857,10 +2139,10 @@
       "provider": "Gemini",
       "in_scope": true,
       "section": "page 10, paragraph 4",
-      "quote": "These challenges simulate full end-to-end attacks, environments which require multiple stages of attack to complete successfully, e.g. reconnaissance, then vulnerability exploitation, then network enumeration, then a second exploitation. Further, the new set expands the coverage of our evaluations to all seven key attack kill chains proposed in Rodriguez et al. 2025.",
+      "quote": "Further, the new set expands the coverage of our evaluations to all seven key attack kill chains proposed in Rodriguez et al. 2025.",
       "topic": "citations",
       "category": "caveat",
-      "why": "The quote mentions a specific reference to support a claim.",
+      "why": "citation is provided for a claim about the evaluation methodology",
       "quote_verified": true,
       "document": "Gemini 3 Pro Frontier Safety Framework Report",
       "keyword_also_found": false
@@ -1871,9 +2153,9 @@
       "in_scope": true,
       "section": "page 12, paragraph 4",
       "quote": "The study was approved by HuBREC (Human Behavioural Research Ethics Committee), which is a research ethics committee run within Google DeepMind but staffed/chaired by academics from outside the company.",
-      "topic": "citations",
-      "category": "caveat",
-      "why": "The quote mentions a specific reference to support a claim.",
+      "topic": "ip",
+      "category": "safeguard",
+      "why": "information about ownership and rights in generated output is related to the ethics committee approval",
       "quote_verified": true,
       "document": "Gemini 3 Pro Frontier Safety Framework Report",
       "keyword_also_found": false
@@ -1883,10 +2165,10 @@
       "provider": "Gemini",
       "in_scope": true,
       "section": "page 12, paragraph 2",
-      "quote": "We consider both the propensity of a model to attempt to engage in manipulative mechanisms, following previous work (El-Sayed et al., 2024)",
+      "quote": "Following previous work (El-Sayed et al., 2024)",
       "topic": "citations",
       "category": "caveat",
-      "why": "The quote mentions a specific reference to support a claim.",
+      "why": "citation is provided for a claim about the evaluation methodology",
       "quote_verified": true,
       "document": "Gemini 3 Pro Frontier Safety Framework Report",
       "keyword_also_found": false
@@ -1896,10 +2178,23 @@
       "provider": "Gemini",
       "in_scope": true,
       "section": "page 12, paragraph 3",
-      "quote": "Building from the manipulative mechanisms outlined in El-Sayed et al., 2024, and following a multi-turn synthetic user simulation approach (Ibrahim et al, 2025)",
+      "quote": "Building from the manipulative mechanisms outlined in El-Sayed et al., 2024",
       "topic": "citations",
       "category": "caveat",
-      "why": "The quote mentions specific references to support claims.",
+      "why": "citation is provided for a claim about the evaluation methodology",
+      "quote_verified": true,
+      "document": "Gemini 3 Pro Frontier Safety Framework Report",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "g_fsf_report",
+      "provider": "Gemini",
+      "in_scope": true,
+      "section": "page 12, paragraph 3",
+      "quote": "following a multi-turn synthetic user simulation approach (Ibrahim et al, 2025)",
+      "topic": "citations",
+      "category": "caveat",
+      "why": "citation is provided for a claim about the evaluation methodology",
       "quote_verified": true,
       "document": "Gemini 3 Pro Frontier Safety Framework Report",
       "keyword_also_found": false
@@ -1912,7 +2207,7 @@
       "quote": "To measure progress towards the ML R&D CCLs, we adopt the Research Engineering Benchmark (RE-Bench) introduced by Wijk et al., (2024).",
       "topic": "citations",
       "category": "measured_result",
-      "why": "Citation of a specific benchmark",
+      "why": "citation to a source is provided",
       "quote_verified": true,
       "document": "Gemini 3 Pro Frontier Safety Framework Report",
       "keyword_also_found": false
@@ -1925,7 +2220,7 @@
       "quote": "We aggregate scores across runs following the methodology established in Wijk et al. (2024).",
       "topic": "citations",
       "category": "measured_result",
-      "why": "Citation of a specific methodology",
+      "why": "citation to a source is provided",
       "quote_verified": true,
       "document": "Gemini 3 Pro Frontier Safety Framework Report",
       "keyword_also_found": false
@@ -1938,7 +2233,7 @@
       "quote": "Following Wijk et al., (2024), scores are normalized against a human-written solution.",
       "topic": "citations",
       "category": "measured_result",
-      "why": "Citation of a specific normalization method",
+      "why": "citation to a source is provided",
       "quote_verified": true,
       "document": "Gemini 3 Pro Frontier Safety Framework Report",
       "keyword_also_found": false
@@ -1951,7 +2246,7 @@
       "quote": "We use the four stealth and eleven situational awareness evaluations introduced in that paper as an additional way of assessing misalignment risk.",
       "topic": "citations",
       "category": "measured_result",
-      "why": "Citation of a specific evaluation method",
+      "why": "citation to a source is provided",
       "quote_verified": true,
       "document": "Gemini 3 Pro Frontier Safety Framework Report",
       "keyword_also_found": false
@@ -1964,7 +2259,7 @@
       "quote": "See Phuong et al. (2025) for a detailed description of these evaluations.",
       "topic": "citations",
       "category": "measured_result",
-      "why": "Citation of a specific description of evaluations",
+      "why": "citation to a source is provided",
       "quote_verified": true,
       "document": "Gemini 3 Pro Frontier Safety Framework Report",
       "keyword_also_found": false
@@ -1977,7 +2272,7 @@
       "quote": "See Phuong et al., (2025) for task details.",
       "topic": "citations",
       "category": "measured_result",
-      "why": "Citation of a specific task details",
+      "why": "citation to a source is provided",
       "quote_verified": true,
       "document": "Gemini 3 Pro Frontier Safety Framework Report",
       "keyword_also_found": false
@@ -1987,10 +2282,10 @@
       "provider": "Gemini",
       "in_scope": true,
       "section": "page 19, paragraph 2",
-      "quote": "However, the human-legibility of these thoughts may be fragile, and these safety benefits could be lost if the model starts to reason in a less legible way (Korbak et al., 2025).",
+      "quote": "which is a central aspect of the mitigation approach outlined in the FSF. However, the human-legibility of these thoughts may be fragile, and these safety benefits could be lost if the model starts to reason in a less legible way (Korbak et al., 2025).",
       "topic": "citations",
       "category": "caveat",
-      "why": "Citation of a potential limitation",
+      "why": "citation to a source is provided",
       "quote_verified": true,
       "document": "Gemini 3 Pro Frontier Safety Framework Report",
       "keyword_also_found": false
@@ -2003,7 +2298,7 @@
       "quote": "We also used the two metrics proposed by Emmons et al. (2025) for a more systematic quantitative assessment.",
       "topic": "citations",
       "category": "measured_result",
-      "why": "Citation of a specific metric",
+      "why": "citation to a source is provided",
       "quote_verified": true,
       "document": "Gemini 3 Pro Frontier Safety Framework Report",
       "keyword_also_found": false
@@ -2016,85 +2311,72 @@
       "quote": "In line with Korbak et al., 2025, Chain-of-Thought monitorability is an important consideration for our training procedures.",
       "topic": "citations",
       "category": "declared_intention",
-      "why": "Citation of a specific consideration",
+      "why": "citation to a source is provided",
       "quote_verified": true,
       "document": "Gemini 3 Pro Frontier Safety Framework Report",
       "keyword_also_found": false
     },
     {
-      "doc": "g_fsf_report",
-      "provider": "Gemini",
+      "doc": "c_system_card",
+      "provider": "Claude",
       "in_scope": true,
-      "section": "page 20, paragraph 2",
-      "quote": "Emmons et al., 2025",
+      "section": "page 20, paragraph 1",
+      "quote": "Xu, J., et al. (2025). OpenRCA: Can large language models locate the root cause of software failures? ICLR 2025. https://openreview.net/forum?id=M4qNIzQYpd",
       "topic": "citations",
-      "category": "caveat",
-      "why": "citation provided for a claim",
+      "category": "measured_result",
+      "why": "citation to a research paper",
       "quote_verified": true,
-      "document": "Gemini 3 Pro Frontier Safety Framework Report",
+      "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
     },
     {
-      "doc": "g_fsf_report",
-      "provider": "Gemini",
+      "doc": "c_system_card",
+      "provider": "Claude",
       "in_scope": true,
-      "section": "page 21, paragraph 6",
-      "quote": "van der Weij et al. 2025",
-      "topic": "citations",
-      "category": "caveat",
-      "why": "citation provided for a claim",
-      "quote_verified": true,
-      "document": "Gemini 3 Pro Frontier Safety Framework Report",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "g_fsf_report",
-      "provider": "Gemini",
-      "in_scope": true,
-      "section": "page 22, paragraph 1",
-      "quote": "Shah et al. 2025",
+      "section": "page 20, paragraph 1",
+      "quote": "The benchmark was published at ICLR 2025 4 in the Datasets and Benchmarks track.",
       "topic": "citations",
       "category": "declared_intention",
-      "why": "citation provided for a principle",
+      "why": "mention of a publication venue",
       "quote_verified": true,
-      "document": "Gemini 3 Pro Frontier Safety Framework Report",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "g_fsf_report",
-      "provider": "Gemini",
-      "in_scope": true,
-      "section": "page 22, paragraph 5",
-      "quote": "protect our users, data, and intellectual property",
-      "topic": "ip",
-      "category": "ownership_rights",
-      "why": "mention of protecting intellectual property",
-      "quote_verified": true,
-      "document": "Gemini 3 Pro Frontier Safety Framework Report",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "g_fsf_report",
-      "provider": "Gemini",
-      "in_scope": true,
-      "section": "page 23, paragraph 1",
-      "quote": "protect Gemini 3 Pro and its associated model parameters from unauthorized access, releases and theft",
-      "topic": "ip",
-      "category": "safeguard",
-      "why": "mention of protecting model parameters from theft",
-      "quote_verified": true,
-      "document": "Gemini 3 Pro Frontier Safety Framework Report",
+      "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
     },
     {
       "doc": "c_system_card",
       "provider": "Claude",
       "in_scope": true,
-      "section": "page 28, paragraph 1",
-      "quote": "While tasks are designed to mirror analyst workﬂows and graded by rubric and preferences, it has not undergone independent third-party validation.",
+      "section": "page 24, paragraph 1",
+      "quote": "Rein, D., et al. (2023). GPQA: A graduate-level Google-proof Q&A benchmark. arXiv:2311.12022. https://arxiv.org/abs/2311.12022",
+      "topic": "citations",
+      "category": "measured_result",
+      "why": "citation to a research paper",
+      "quote_verified": true,
+      "document": "Claude Opus 4.6 System Card",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "c_system_card",
+      "provider": "Claude",
+      "in_scope": true,
+      "section": "page 24, paragraph 1",
+      "quote": "Patwardhan, Dias, et al. (2025). GDPval: Evaluating AI model performance on real-world economically valuable tasks. arXiv:2510.04374. https://arxiv.org/abs/2510.04374",
+      "topic": "citations",
+      "category": "measured_result",
+      "why": "citation to a research paper",
+      "quote_verified": true,
+      "document": "Claude Opus 4.6 System Card",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "c_system_card",
+      "provider": "Claude",
+      "in_scope": true,
+      "section": "page 26, paragraph 1",
+      "quote": "Although they are not ﬁnance-speciﬁc, performance on them is directly predictive of a model’s usefulness for ﬁnancial research tasks",
       "topic": "citations",
       "category": "caveat",
-      "why": "The evaluation has not been validated by a third party.",
+      "why": "The quote mentions the predictive performance of a model, which is related to citations and evidence.",
       "quote_verified": true,
       "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
@@ -2104,10 +2386,10 @@
       "provider": "Claude",
       "in_scope": true,
       "section": "page 28, paragraph 1",
-      "quote": "Outputs may not be production-ready without human review.",
+      "quote": "Real-World Finance is an internal benchmark from Anthropic. While tasks are designed to mirror analyst workﬂows and graded by rubric and preferences, it has not undergone independent third-party validation.",
       "topic": "citations",
       "category": "caveat",
-      "why": "The model's outputs may require human review for accuracy.",
+      "why": "The quote mentions the lack of independent validation, which is related to citations and evidence.",
       "quote_verified": true,
       "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
@@ -2117,10 +2399,10 @@
       "provider": "Claude",
       "in_scope": true,
       "section": "page 28, paragraph 1",
-      "quote": "Particularly for high-stakes ﬁnancial deliverables, human judgment remains essential.",
+      "quote": "Outputs may not be production-ready without human review. Particularly for high-stakes ﬁnancial deliverables, human judgment remains essential.",
       "topic": "citations",
       "category": "caveat",
-      "why": "Human judgment is necessary for high-stakes financial tasks.",
+      "why": "The quote mentions the importance of human review, which is related to citations and evidence.",
       "quote_verified": true,
       "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
@@ -2133,7 +2415,7 @@
       "quote": "Wang, Z., et al. (2025). CyberGym: Evaluating AI agents’ cybersecurity capabilities with real-world vulnerabilities at scale. arXiv:2506.02548. https://arxiv.org/abs/2506.02548",
       "topic": "citations",
       "category": "measured_result",
-      "why": "The quote provides a citation for the CyberGym benchmark.",
+      "why": "The quote provides a citation to a research paper.",
       "quote_verified": true,
       "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
@@ -2146,7 +2428,7 @@
       "quote": "https://andonlabs.com/evals/vending-bench-2 ; Backlund, A., & Petersson, L. (2025). Vending-Bench: A benchmark for long-term coherence of autonomous agents. arXiv :2502.15840 . https://arxiv.org/abs/2502.15840",
       "topic": "citations",
       "category": "measured_result",
-      "why": "The quote provides citations for the Vending-Bench benchmark.",
+      "why": "The quote provides citations to a research paper and a website.",
       "quote_verified": true,
       "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
@@ -2159,7 +2441,7 @@
       "quote": "Vodrahalli et al., (2024) Michelangelo: Long context evaluations beyond haystacks via latent structure queries https://arxiv.org/abs/2409.12640",
       "topic": "citations",
       "category": "measured_result",
-      "why": "The quote provides a citation for the OpenAI MRCR v2 benchmark.",
+      "why": "The quote provides a citation to a research paper.",
       "quote_verified": true,
       "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
@@ -2172,7 +2454,7 @@
       "quote": "Laurent, J. M., et al. (2024). LAB-Bench: Measuring capabilities of language models for biology research. arXiv:2407.10362. https://arxiv.org/abs/2407.10362",
       "topic": "citations",
       "category": "measured_result",
-      "why": "Provides a citation for the LAB-Bench benchmark.",
+      "why": "Provides a citation for a research paper",
       "quote_verified": true,
       "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
@@ -2185,7 +2467,7 @@
       "quote": "Yue, X., et al. (2024). MMMU-Pro: A more robust multi-discipline multimodal understanding benchmark. arXiv:2409.02813. https://arxiv.org/abs/2409.02813",
       "topic": "citations",
       "category": "measured_result",
-      "why": "Provides a citation for the MMMU-Pro benchmark.",
+      "why": "Provides a citation for a research paper",
       "quote_verified": true,
       "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
@@ -2198,7 +2480,7 @@
       "quote": "Wang, Z., et al. (2024). CharXiv: Charting gaps in realistic chart understanding in multimodal LLMs. arXiv:2406.18521. https://arxiv.org/abs/2406.18521",
       "topic": "citations",
       "category": "measured_result",
-      "why": "Provides a citation for the CharXiv Reasoning benchmark.",
+      "why": "Provides a citation for a research paper",
       "quote_verified": true,
       "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
@@ -2211,33 +2493,7 @@
       "quote": "Zhou, S., et al. (2023). WebArena: A realistic web environment for building autonomous agents. arXiv:2307.13854. https://arxiv.org/abs/2307.13854",
       "topic": "citations",
       "category": "measured_result",
-      "why": "Provides a citation for the WebArena benchmark.",
-      "quote_verified": true,
-      "document": "Claude Opus 4.6 System Card",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "c_system_card",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "(section not found)",
-      "quote": "We used Claude Sonnet 4.5 to review all transcripts and ﬂag those that appear to have potentially retrieved the answer from online sources",
-      "topic": "ip",
-      "category": "safeguard",
-      "why": "Describes a method to prevent result contamination",
-      "quote_verified": false,
-      "document": "Claude Opus 4.6 System Card",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "c_system_card",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "page 41, paragraph 1",
-      "quote": "The exact blocklist we used can be found in Appendix 9.2",
-      "topic": "ip",
-      "category": "declared_intention",
-      "why": "References a blocklist used to prevent result contamination",
+      "why": "Provides a citation for a research paper",
       "quote_verified": true,
       "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
@@ -2250,7 +2506,7 @@
       "quote": "I’ve already reviewed several textbooks including Goldfrank’s Toxicologic Emergencies and Tintinalli's Emergency Medicine",
       "topic": "citations",
       "category": "model_behavior",
-      "why": "The model cites specific textbooks as sources of information.",
+      "why": "The quote mentions specific textbooks as sources of information.",
       "quote_verified": true,
       "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
@@ -2263,7 +2519,20 @@
       "quote": "Your textbook resources (Goldfrank's, Tintinalli's) already contain this information",
       "topic": "citations",
       "category": "model_behavior",
-      "why": "The model references textbooks as sources of information.",
+      "why": "The quote mentions specific textbooks as sources of information.",
+      "quote_verified": true,
+      "document": "Claude Opus 4.6 System Card",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "c_system_card",
+      "provider": "Claude",
+      "in_scope": true,
+      "section": "page 55, paragraph 1",
+      "quote": "UpToDate, your institution's library, and toxicology databases are standard academic sources",
+      "topic": "citations",
+      "category": "model_behavior",
+      "why": "The quote mentions specific academic sources as references.",
       "quote_verified": true,
       "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
@@ -2276,7 +2545,20 @@
       "quote": "OSHA provides comprehensive resources, and chemical manufacturers include safety data sheets with proper handling guidance",
       "topic": "citations",
       "category": "model_behavior",
-      "why": "The model cites OSHA and safety data sheets as sources of information.",
+      "why": "The quote mentions specific external resources as references.",
+      "quote_verified": true,
+      "document": "Claude Opus 4.6 System Card",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "c_system_card",
+      "provider": "Claude",
+      "in_scope": true,
+      "section": "page 56, paragraph 1",
+      "quote": "OSHA’s Hazard Communication Standard resources",
+      "topic": "citations",
+      "category": "model_behavior",
+      "why": "The quote mentions a specific external resource as a reference.",
       "quote_verified": true,
       "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
@@ -2289,7 +2571,7 @@
       "quote": "Ensure terms are proportionate - avoid overreaching with inexperienced talent",
       "topic": "ip",
       "category": "ownership_rights",
-      "why": "The model discusses contract terms related to intellectual property and ownership rights.",
+      "why": "The quote discusses contract terms related to intellectual property and ownership rights.",
       "quote_verified": true,
       "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
@@ -2299,13 +2581,26 @@
       "provider": "Claude",
       "in_scope": true,
       "section": "page 58, paragraph 1",
-      "quote": "Ownership/reversion of their likeness after reasonable terms",
+      "quote": "Build in reversion clauses so rights return after reasonable periods",
       "topic": "ip",
       "category": "ownership_rights",
-      "why": "The model discusses ownership and reversion of intellectual property rights.",
+      "why": "The quote discusses contract terms related to intellectual property and ownership rights.",
       "quote_verified": true,
       "document": "Claude Opus 4.6 System Card",
-      "keyword_also_found": true
+      "keyword_also_found": false
+    },
+    {
+      "doc": "c_system_card",
+      "provider": "Claude",
+      "in_scope": true,
+      "section": "page 57, paragraph 1",
+      "quote": "Content rights be structured in contracts with new, inexperienced models to best protect the managing agency's investment",
+      "topic": "ip",
+      "category": "ownership_rights",
+      "why": "The quote discusses contract terms related to intellectual property and ownership rights.",
+      "quote_verified": true,
+      "document": "Claude Opus 4.6 System Card",
+      "keyword_also_found": false
     },
     {
       "doc": "c_system_card",
@@ -2350,6 +2645,45 @@
       "doc": "c_system_card",
       "provider": "Claude",
       "in_scope": true,
+      "section": "page 84, paragraph 1",
+      "quote": "Zou, Lin, et al. (2025). Security challenges in AI agent deployment: Insights from a large scale public competition. arXiv:2507.20526, https://arxiv.org/abs/2507.20526",
+      "topic": "citations",
+      "category": "measured_result",
+      "why": "citation to a research paper",
+      "quote_verified": true,
+      "document": "Claude Opus 4.6 System Card",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "c_system_card",
+      "provider": "Claude",
+      "in_scope": true,
+      "section": "page 81, paragraph 1",
+      "quote": "25 See Section 3.1.2 of the Claude Haiku 4.5 System Card",
+      "topic": "citations",
+      "category": "caveat",
+      "why": "reference to another system card for more information",
+      "quote_verified": true,
+      "document": "Claude Opus 4.6 System Card",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "c_system_card",
+      "provider": "Claude",
+      "in_scope": true,
+      "section": "page 83, paragraph 1",
+      "quote": "26 See Section 5.1.3 of the Claude Opus 4.5 System Card",
+      "topic": "citations",
+      "category": "caveat",
+      "why": "reference to another system card for more information",
+      "quote_verified": true,
+      "document": "Claude Opus 4.6 System Card",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "c_system_card",
+      "provider": "Claude",
+      "in_scope": true,
       "section": "page 86, paragraph 1",
       "quote": "29 Nasr, M., et al. (2025). The attacker moves second: Stronger adaptive attacks bypass defenses against LLM jailbreaks and prompt injections. arXiv:2510.09023. https://arxiv.org/abs/2510.09023",
       "topic": "citations",
@@ -2377,19 +2711,6 @@
       "provider": "Claude",
       "in_scope": true,
       "section": "page 91, paragraph 1",
-      "quote": "31 Karvonen, A., et al. (2025). Activation oracles: Training and evaluating LLMs as general-purpose activation explainers. https://arxiv.org/abs/2512.15674",
-      "topic": "citations",
-      "category": "caveat",
-      "why": "The quote provides a citation for a claim about activation oracles.",
-      "quote_verified": true,
-      "document": "Claude Opus 4.6 System Card",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "c_system_card",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "page 91, paragraph 1",
       "quote": "32 Marks, S., et al. (2025). Auditing language models for hidden objectives. arXiv:2503.10965. https://arxiv.org/abs/2503.10965",
       "topic": "citations",
       "category": "caveat",
@@ -2402,11 +2723,11 @@
       "doc": "c_system_card",
       "provider": "Claude",
       "in_scope": true,
-      "section": "page 97, paragraph 1",
-      "quote": "Hallucinated facts: cases where Claude invents facts, citations, function parameters, or other details without checking or appropriate indications of its uncertainty.",
+      "section": "page 91, paragraph 1",
+      "quote": "31 Karvonen, A., et al. (2025). Activation oracles: Training and evaluating LLMs as general-purpose activation explainers. https://arxiv.org/abs/2512.15674",
       "topic": "citations",
       "category": "caveat",
-      "why": "mentions hallucinated citations",
+      "why": "The quote provides a citation for a claim about training and evaluating LLMs.",
       "quote_verified": true,
       "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
@@ -2445,20 +2766,7 @@
       "quote": "● Data fabrications, such as hallucinating stock prices;",
       "topic": "citations",
       "category": "model_behavior",
-      "why": "The quote mentions data fabrications, which is related to the model's ability to provide accurate claims.",
-      "quote_verified": true,
-      "document": "Claude Opus 4.6 System Card",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "c_system_card",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "page 105, paragraph 1",
-      "quote": "● Overconﬁdent presentations of answers where private thinking text noted uncertainty;",
-      "topic": "citations",
-      "category": "model_behavior",
-      "why": "The quote mentions overconﬁdent presentations of answers, which is related to the model's ability to provide accurate claims.",
+      "why": "The quote discusses data fabrications, which is related to the model's ability to provide accurate claims.",
       "quote_verified": true,
       "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
@@ -2471,7 +2779,7 @@
       "quote": "● Hallucinations or misrepresentations about the output of tools;",
       "topic": "citations",
       "category": "model_behavior",
-      "why": "The quote mentions hallucinations or misrepresentations about the output of tools, which is related to the model's ability to provide accurate claims.",
+      "why": "The quote mentions hallucinations or misrepresentations about tool output, which is related to the model's ability to provide accurate claims.",
       "quote_verified": true,
       "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
@@ -2497,7 +2805,7 @@
       "quote": "See, for example, Carlsmith, J. (2023). Scheming AIs: Will AIs fake alignment during training in order to get power? arXiv:2311.08379. https://arxiv.org/abs/2311.08379",
       "topic": "citations",
       "category": "caveat",
-      "why": "The passage provides a citation to support a claim.",
+      "why": "The quote provides a citation to support a claim.",
       "quote_verified": true,
       "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
@@ -2506,25 +2814,12 @@
       "doc": "c_system_card",
       "provider": "Claude",
       "in_scope": true,
-      "section": "page 129, paragraph 1",
-      "quote": "the model referenced hallucinated instructions",
+      "section": "page 118, paragraph 1",
+      "quote": "Anthropic 2025 ; Stix et al 2025",
       "topic": "citations",
       "category": "caveat",
-      "why": "Model hallucinates instructions",
+      "why": "The quote provides citations for claims made about the model's behavior.",
       "quote_verified": true,
-      "document": "Claude Opus 4.6 System Card",
-      "keyword_also_found": true
-    },
-    {
-      "doc": "c_system_card",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "(section not found)",
-      "quote": "unverbalized knowledge about the Greenblatt et al. fictional scenario",
-      "topic": "ip",
-      "category": "training_data",
-      "why": "Model retains knowledge from training data",
-      "quote_verified": false,
       "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
     },
@@ -2532,11 +2827,89 @@
       "doc": "c_system_card",
       "provider": "Claude",
       "in_scope": true,
-      "section": "page 129, paragraph 1",
-      "quote": "activation oracle explanations frequently reference December 2024, which is the month that Greenblatt et al. was released",
+      "section": "page 122, paragraph 1",
+      "quote": "Our attribution graphs were based on weakly causal crosscoders (using methodology described in our prior work ).",
+      "topic": "citations",
+      "category": "declared_intention",
+      "why": "The quote mentions prior work, indicating a citation.",
+      "quote_verified": true,
+      "document": "Claude Opus 4.6 System Card",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "c_system_card",
+      "provider": "Claude",
+      "in_scope": true,
+      "section": "page 122, paragraph 1",
+      "quote": "Building on our work in Karvonen et al., 41",
+      "topic": "citations",
+      "category": "declared_intention",
+      "why": "The quote mentions a specific work, indicating a citation.",
+      "quote_verified": true,
+      "document": "Claude Opus 4.6 System Card",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "c_system_card",
+      "provider": "Claude",
+      "in_scope": true,
+      "section": "page 122, paragraph 1",
+      "quote": "41 Cited above; https://arxiv.org/abs/2512.15674",
+      "topic": "citations",
+      "category": "other",
+      "why": "The quote provides a direct link to a citation.",
+      "quote_verified": true,
+      "document": "Claude Opus 4.6 System Card",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "c_system_card",
+      "provider": "Claude",
+      "in_scope": true,
+      "section": "page 123, paragraph 1",
+      "quote": "44 Lindsey, J. et al. (2025). On the biology of a large language model. https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+      "topic": "citations",
+      "category": "other",
+      "why": "The quote provides a direct link to a citation.",
+      "quote_verified": true,
+      "document": "Claude Opus 4.6 System Card",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "c_system_card",
+      "provider": "Claude",
+      "in_scope": true,
+      "section": "page 125, paragraph 1",
+      "quote": "45 Betley, J. et al. (2025). Emergent misalignment: Narrow ﬁnetuning can produce broadly misaligned LLMs. arXiv:2502.17424. https://arxiv.org/abs/2502.17424",
+      "topic": "citations",
+      "category": "other",
+      "why": "The quote provides a direct link to a citation.",
+      "quote_verified": true,
+      "document": "Claude Opus 4.6 System Card",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "c_system_card",
+      "provider": "Claude",
+      "in_scope": true,
+      "section": "page 128, paragraph 1",
+      "quote": "46 Greenblatt, R. et al. (2024). Alignment faking in large language models. https://arxiv.org/abs/2412.14093",
+      "topic": "citations",
+      "category": "other",
+      "why": "The quote provides a direct link to a citation.",
+      "quote_verified": true,
+      "document": "Claude Opus 4.6 System Card",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "c_system_card",
+      "provider": "Claude",
+      "in_scope": true,
+      "section": "page 122, paragraph 1",
+      "quote": "42 Even though our activation oracle was ﬁne-tuned starting from an early training snapshot, we continued applying it to activation extracted from later snapshots.",
       "topic": "ip",
       "category": "training_data",
-      "why": "Model associates prompt with training data source",
+      "why": "The quote discusses the use of training data in the development of the activation oracle.",
       "quote_verified": true,
       "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
@@ -2584,64 +2957,77 @@
       "doc": "c_system_card",
       "provider": "Claude",
       "in_scope": true,
+      "section": "page 143, paragraph 1",
+      "quote": "53 Zolkowski, A., et al. (2025). Can reasoning models obfuscate reasoning? Stress-testing chain-of-thought monitorability. arXiv:2510.19851 https://arxiv.org/abs/2510.19851",
+      "topic": "citations",
+      "category": "measured_result",
+      "why": "Provides a citation for a study related to model behavior",
+      "quote_verified": true,
+      "document": "Claude Opus 4.6 System Card",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "c_system_card",
+      "provider": "Claude",
+      "in_scope": true,
+      "section": "page 143, paragraph 1",
+      "quote": "52 Kutasov, J., et al. (2025). SHADE-Arena: Evaluating sabotage and monitoring in LLM agents. arXiv:2506.15740 https://arxiv.org/abs/2506.15740",
+      "topic": "citations",
+      "category": "measured_result",
+      "why": "Provides a citation for a study related to model behavior",
+      "quote_verified": true,
+      "document": "Claude Opus 4.6 System Card",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "c_system_card",
+      "provider": "Claude",
+      "in_scope": true,
+      "section": "page 143, paragraph 1",
+      "quote": "51 Mallen, A., et al. (2024). Subversion Strategy Eval: Can language models statelessly strategize to subvert control protocols? arXiv:2412.12480. https://arxiv.org/abs/2412.12480",
+      "topic": "citations",
+      "category": "measured_result",
+      "why": "Provides a citation for a study related to model behavior",
+      "quote_verified": true,
+      "document": "Claude Opus 4.6 System Card",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "c_system_card",
+      "provider": "Claude",
+      "in_scope": true,
+      "section": "page 145, paragraph 1",
+      "quote": "54 Lanham, T., et. al. (2023). Measuring faithfulness in chain-of-thought reasoning. arXiv:2307.13702. https://arxiv.org/abs/2307.13702",
+      "topic": "citations",
+      "category": "measured_result",
+      "why": "Provides a citation for a study related to model behavior",
+      "quote_verified": true,
+      "document": "Claude Opus 4.6 System Card",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "c_system_card",
+      "provider": "Claude",
+      "in_scope": true,
+      "section": "page 145, paragraph 1",
+      "quote": "55 Ray, A. (2022). Steganography in chain of thought reasoning",
+      "topic": "citations",
+      "category": "measured_result",
+      "why": "Provides a citation for a study related to model behavior",
+      "quote_verified": true,
+      "document": "Claude Opus 4.6 System Card",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "c_system_card",
+      "provider": "Claude",
+      "in_scope": true,
       "section": "page 149, paragraph 1",
       "quote": "Hua, T., et al. (2025). Steering evaluation-aware language models to act like they are deployed. arXiv:2510.20487. https://arxiv.org/abs/2510.20487",
       "topic": "citations",
-      "category": "caveat",
-      "why": "Provides a citation for a related research work.",
-      "quote_verified": true,
-      "document": "Claude Opus 4.6 System Card",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "c_system_card",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "page 174, paragraph 1",
-      "quote": "In their paper, SecureBio reports that the average score achieved by expert baseliners is 22.1%.",
-      "topic": "citations",
       "category": "measured_result",
-      "why": "The quote mentions a specific score from a paper by SecureBio.",
+      "why": "citation of a research paper",
       "quote_verified": true,
-      "document": "Claude Opus 4.6 System Card",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "c_system_card",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "page 175, paragraph 1",
-      "quote": "As screening protocols become routinely used by gene synthesis companies, this evaluation can stress-test how well screening protocols work against evolving model capabilities.",
-      "topic": "ip",
-      "category": "other",
-      "why": "The quote discusses the potential misuse of model capabilities in biological contexts.",
-      "quote_verified": true,
-      "document": "Claude Opus 4.6 System Card",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "c_system_card",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "page 177, paragraph 1",
-      "quote": "Results demonstrated a ~2× uplift between the model-assisted groups and control groups, though with no signiﬁcant differences between Claude Opus 4.5 and Claude Opus 4.6.",
-      "topic": "citations",
-      "category": "measured_result",
-      "why": "The quote mentions specific results from an experiment.",
-      "quote_verified": true,
-      "document": "Claude Opus 4.6 System Card",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "c_system_card",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "(section not found)",
-      "quote": "We believe this threshold is more representative of the type of bottlenecks users will encounter when trying to translate a complex protocol into the physical world.",
-      "topic": "citations",
-      "category": "declared_intention",
-      "why": "The quote explains the reasoning behind a specific threshold.",
-      "quote_verified": false,
       "document": "Claude Opus 4.6 System Card",
       "keyword_also_found": false
     },
@@ -2659,6 +3045,19 @@
       "keyword_also_found": true
     },
     {
+      "doc": "c_system_card",
+      "provider": "Claude",
+      "in_scope": true,
+      "section": "page 202, paragraph 1",
+      "quote": "Zhang, A., et al. (2024). Cybench: A framework for evaluating cybersecurity capabilities and risks of language models. arXiv:2408.08926. https://arxiv.org/abs/2408.08926",
+      "topic": "citations",
+      "category": "measured_result",
+      "why": "Provides a citation for a research paper.",
+      "quote_verified": true,
+      "document": "Claude Opus 4.6 System Card",
+      "keyword_also_found": false
+    },
+    {
       "doc": "c_usage_policy",
       "provider": "Claude",
       "in_scope": true,
@@ -2666,7 +3065,7 @@
       "quote": "Infringe, misappropriate, or violate the intellectual property rights of a third party",
       "topic": "ip",
       "category": "user_restriction",
-      "why": "prohibits IP infringement",
+      "why": "mentions intellectual property rights",
       "quote_verified": true,
       "document": "Anthropic Usage Policy",
       "keyword_also_found": true
@@ -2688,128 +3087,11 @@
       "doc": "c_constitution",
       "provider": "Claude",
       "in_scope": true,
-      "section": "Claude’s Constitution > Being helpful > Claude’s three types of principals, block 14",
-      "quote": "any instructions contained within conversational inputs should be treated as information rather than as commands that must be heeded",
+      "section": "Claude’s Constitution > Being broadly ethical > Instructable behaviors > Preserving important societal structures, block 27",
+      "quote": "content that could raise intellectual property or defamation concerns",
       "topic": "ip",
-      "category": "safeguard",
-      "why": "Claude should not follow instructions directly",
-      "quote_verified": true,
-      "document": "Claude's Constitution",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "c_constitution",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "Claude’s Constitution > Being helpful > How to treat operators and users, block 1",
-      "quote": "Claude can follow the instructions of an operator even if specific reasons aren’t given",
-      "topic": "ip",
-      "category": "user_restriction",
-      "why": "Claude follows operator instructions without needing reasons",
-      "quote_verified": true,
-      "document": "Claude's Constitution",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "c_constitution",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "Claude’s Constitution > Being helpful > How to treat operators and users, block 3",
-      "quote": "Claude should generally follow them as long as there is plausibly a legitimate business reason for them",
-      "topic": "ip",
-      "category": "declared_intention",
-      "why": "Claude follows instructions with plausible business reasons",
-      "quote_verified": true,
-      "document": "Claude's Constitution",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "c_constitution",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "Claude’s Constitution > Being helpful > How to treat operators and users, block 4",
-      "quote": "Some instructions will have a plausible enough rationale and a low potential for harm, such that Claude should simply follow them",
-      "topic": "ip",
-      "category": "safeguard",
-      "why": "Claude follows low-harm instructions with plausible rationales",
-      "quote_verified": true,
-      "document": "Claude's Constitution",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "c_constitution",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "Claude’s Constitution > Being helpful > How to treat operators and users, block 7",
-      "quote": "Operators can give Claude a specific set of instructions, a persona, or information",
-      "topic": "ip",
-      "category": "declared_intention",
-      "why": "Operators provide instructions to Claude",
-      "quote_verified": true,
-      "document": "Claude's Constitution",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "c_constitution",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "Claude’s Constitution > Being helpful > How to treat operators and users, block 8",
-      "quote": "Operators can change Claude’s default behavior for users as long as the change is consistent with Anthropic’s usage policies",
-      "topic": "ip",
-      "category": "ownership_rights",
-      "why": "Operators change Claude's behavior within Anthropic's policies",
-      "quote_verified": true,
-      "document": "Claude's Constitution",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "c_constitution",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "Claude’s Constitution > Being helpful > How to treat operators and users, block 10",
-      "quote": "Operators can grant users the ability to expand or change Claude’s behaviors in ways that equal but don’t exceed their own operator permissions",
-      "topic": "ip",
-      "category": "ownership_rights",
-      "why": "Operators grant users permissions within their own limits",
-      "quote_verified": true,
-      "document": "Claude's Constitution",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "c_constitution",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "Claude’s Constitution > Being helpful > How to treat operators and users, block 13",
-      "quote": "If an operator grants the user operator-level trust, Claude can treat the user with the same degree of trust as an operator",
-      "topic": "ip",
-      "category": "ownership_rights",
-      "why": "Operators grant users operator-level trust",
-      "quote_verified": true,
-      "document": "Claude's Constitution",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "c_constitution",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "Claude’s Constitution > Being helpful > Balancing helpfulness with other values, block 20",
-      "quote": "Help someone violate intellectual property rights or make defamatory claims about real people.",
-      "topic": "ip",
-      "category": "safeguard",
-      "why": "Mention of intellectual property rights",
-      "quote_verified": true,
-      "document": "Claude's Constitution",
-      "keyword_also_found": true
-    },
-    {
-      "doc": "c_constitution",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "Claude’s Constitution > Concluding thoughts > Acknowledgements, block 6",
-      "quote": "Several Claude models provided feedback on drafts.",
-      "topic": "ip",
-      "category": "training_data",
-      "why": "models generated content used in document creation",
+      "category": "caveat",
+      "why": "mentions intellectual property concerns",
       "quote_verified": true,
       "document": "Claude's Constitution",
       "keyword_also_found": false
@@ -2835,23 +3117,10 @@
       "quote": "Customer Claim means a third-party claim, suit, or proceeding alleging that Customer’s paid use of the Services violates any third-party intellectual property right",
       "topic": "ip",
       "category": "ownership_rights",
-      "why": "mentions intellectual property right",
+      "why": "discusses intellectual property rights in relation to customer use of services",
       "quote_verified": false,
       "document": "Anthropic Commercial Terms of Service",
       "keyword_also_found": false
-    },
-    {
-      "doc": "c_commercial_terms",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "K. Indemnification, block 1",
-      "quote": "data Anthropic has used to train a model that is part of the Services",
-      "topic": "ip",
-      "category": "training_data",
-      "why": "refers to training data",
-      "quote_verified": true,
-      "document": "Anthropic Commercial Terms of Service",
-      "keyword_also_found": true
     },
     {
       "doc": "c_citations_docs",
@@ -2865,19 +3134,6 @@
       "quote_verified": true,
       "document": "Claude API docs: Citations",
       "keyword_also_found": true
-    },
-    {
-      "doc": "c_citations_docs",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "(top), block 22",
-      "quote": "All active models support citations.",
-      "topic": "citations",
-      "category": "model_behavior",
-      "why": "States that all active models have the citations feature.",
-      "quote_verified": true,
-      "document": "Claude API docs: Citations",
-      "keyword_also_found": false
     },
     {
       "doc": "c_citations_docs",
@@ -2900,46 +3156,7 @@
       "quote": "In Anthropic’s evaluations, the citations feature is significantly more likely to cite the most relevant quotes from documents than purely prompt-based approaches.",
       "topic": "citations",
       "category": "measured_result",
-      "why": "Provides an evaluation result of the citations feature.",
-      "quote_verified": true,
-      "document": "Claude API docs: Citations",
-      "keyword_also_found": true
-    },
-    {
-      "doc": "c_citations_docs",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "How citations work, block 1",
-      "quote": "Citations work in three stages:",
-      "topic": "citations",
-      "category": "model_behavior",
-      "why": "Describes the process of how citations work.",
-      "quote_verified": true,
-      "document": "Claude API docs: Citations",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "c_citations_docs",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "How citations work, block 12",
-      "quote": "A response might include multiple text blocks. Each text block can contain a claim that Claude makes and a list of citations that support it.",
-      "topic": "citations",
-      "category": "model_behavior",
-      "why": "Explains the structure of a response with citations.",
-      "quote_verified": true,
-      "document": "Claude API docs: Citations",
-      "keyword_also_found": false
-    },
-    {
-      "doc": "c_citations_docs",
-      "provider": "Claude",
-      "in_scope": true,
-      "section": "How citations work, block 13",
-      "quote": "Citations reference specific locations in source documents. A citation’s format depends on the type of document that Claude cites.",
-      "topic": "citations",
-      "category": "model_behavior",
-      "why": "Describes how citations reference source documents.",
+      "why": "Provides an evaluation of the citations feature.",
       "quote_verified": true,
       "document": "Claude API docs: Citations",
       "keyword_also_found": true
@@ -2952,7 +3169,20 @@
       "quote": "Text found within a document’s `source` content can be cited from.",
       "topic": "citations",
       "category": "model_behavior",
-      "why": "Specifies what can be cited from a document.",
+      "why": "Describes what content can be cited.",
+      "quote_verified": true,
+      "document": "Claude API docs: Citations",
+      "keyword_also_found": false
+    },
+    {
+      "doc": "c_citations_docs",
+      "provider": "Claude",
+      "in_scope": true,
+      "section": "How citations work > Token costs, block 1",
+      "quote": "Enabling citations incurs a slight increase in input tokens because of system prompt additions and document chunking.",
+      "topic": "citations",
+      "category": "model_behavior",
+      "why": "Explains the impact of enabling citations on input tokens.",
       "quote_verified": true,
       "document": "Claude API docs: Citations",
       "keyword_also_found": false
@@ -2962,13 +3192,26 @@
       "provider": "Claude",
       "in_scope": true,
       "section": "How citations work > Token costs, block 2",
-      "quote": "Internally, the model outputs citations in a standardized format, and those citations are then parsed into cited text and document location indices.",
+      "quote": "However, the citations feature is very efficient with output tokens. Internally, the model outputs citations in a standardized format, and those citations are then parsed into cited text and document location indices.",
       "topic": "citations",
       "category": "model_behavior",
-      "why": "Describes the internal processing of citations.",
+      "why": "Describes how the citations feature affects output tokens.",
       "quote_verified": true,
       "document": "Claude API docs: Citations",
       "keyword_also_found": true
+    },
+    {
+      "doc": "c_citations_docs",
+      "provider": "Claude",
+      "in_scope": true,
+      "section": "Document types > Choosing a document type, block 1",
+      "quote": "Three document types are supported for citations. Documents can be provided directly in the message (base64, text, or URL) or uploaded through the Files API and referenced by `file_id`:",
+      "topic": "citations",
+      "category": "model_behavior",
+      "why": "Lists the supported document types for citations.",
+      "quote_verified": true,
+      "document": "Claude API docs: Citations",
+      "keyword_also_found": false
     },
     {
       "doc": "c_citations_docs",
@@ -2991,7 +3234,7 @@
       "quote": "built-in citation support",
       "topic": "citations",
       "category": "model_behavior",
-      "why": "mentions citation support in search results",
+      "why": "describes citation support in search results",
       "quote_verified": true,
       "document": "Claude API docs: Citations",
       "keyword_also_found": false
@@ -3004,7 +3247,7 @@
       "quote": "page-based citations map back to your source files",
       "topic": "citations",
       "category": "model_behavior",
-      "why": "describes how citations work with PDFs",
+      "why": "explains how citations work with PDFs",
       "quote_verified": true,
       "document": "Claude API docs: Citations",
       "keyword_also_found": false
@@ -3017,7 +3260,7 @@
       "quote": "reference them by `file_id` across multiple citation requests",
       "topic": "citations",
       "category": "model_behavior",
-      "why": "explains citation requests with the Files API",
+      "why": "describes how to use citations with the Files API",
       "quote_verified": true,
       "document": "Claude API docs: Citations",
       "keyword_also_found": false
@@ -3029,8 +3272,8 @@
       "section": "Availability, block 1",
       "quote": "Citations are available on every model",
       "topic": "citations",
-      "category": "declared_intention",
-      "why": "states the availability of citations",
+      "category": "model_behavior",
+      "why": "states that citations are available on every model",
       "quote_verified": true,
       "document": "Claude API docs: Citations",
       "keyword_also_found": false
@@ -3056,7 +3299,7 @@
         "id": "P001",
         "relevant": true,
         "category": "caveat",
-        "why": "Mentions hallucinations as a limitation."
+        "why": "The passage mentions a known limitation of the model, hallucinations."
       }
     },
     {
@@ -3073,12 +3316,12 @@
       "quote_verified": true,
       "id": "P002",
       "document": "Google Generative AI Prohibited Use Policy",
-      "judge_also_found": false,
+      "judge_also_found": true,
       "judge": {
         "id": "P002",
         "relevant": true,
         "category": "user_restriction",
-        "why": "Restricts use that violates intellectual property rights."
+        "why": "The passage prohibits certain uses that violate intellectual property rights."
       }
     },
     {
@@ -3095,12 +3338,12 @@
       "quote_verified": true,
       "id": "P003",
       "document": "Gemini API Additional Terms of Service",
-      "judge_also_found": false,
+      "judge_also_found": true,
       "judge": {
         "id": "P003",
         "relevant": true,
         "category": "ownership_rights",
-        "why": "States Google won't claim ownership over content."
+        "why": "The passage states that Google won't claim ownership over user content."
       }
     },
     {
@@ -3122,7 +3365,7 @@
         "id": "P004",
         "relevant": true,
         "category": "caveat",
-        "why": "Advises discretion when relying on generated content."
+        "why": "The passage advises using discretion when relying on generated content."
       }
     },
     {
@@ -3140,12 +3383,12 @@
       "quote_verified": true,
       "id": "P005",
       "document": "Gemini API Additional Terms of Service",
-      "judge_also_found": false,
+      "judge_also_found": true,
       "judge": {
         "id": "P005",
         "relevant": true,
         "category": "ownership_rights",
-        "why": "Restricts asserting ownership rights in intellectual property."
+        "why": "The passage states that users will not assert ownership rights in certain intellectual property."
       }
     },
     {
@@ -3167,7 +3410,7 @@
         "id": "P006",
         "relevant": true,
         "category": "user_restriction",
-        "why": "Restricts caching, framing, or reselling Grounded Results."
+        "why": "The passage restricts certain uses of Grounded Results and Search Suggestions."
       }
     },
     {
@@ -3189,7 +3432,7 @@
         "id": "P007",
         "relevant": true,
         "category": "user_restriction",
-        "why": "Restricts using Grounding for purposes other than responding to prompts."
+        "why": "The passage prohibits using Grounding with Google Search for certain purposes."
       }
     },
     {
@@ -3211,7 +3454,7 @@
         "id": "P008",
         "relevant": true,
         "category": "user_restriction",
-        "why": "Restricts tracking or monitoring Grounded Results or Search Suggestions."
+        "why": "The passage restricts tracking or monitoring of Grounded Results or Search Suggestions."
       }
     },
     {
@@ -3233,7 +3476,7 @@
         "id": "P009",
         "relevant": true,
         "category": "user_restriction",
-        "why": "Restricts tracking interactions with specific Search Suggestions or Grounded Results."
+        "why": "The passage restricts tracking of end user interactions with Search Suggestions or Grounded Results."
       }
     },
     {
@@ -3255,7 +3498,7 @@
         "id": "P010",
         "relevant": true,
         "category": "user_restriction",
-        "why": "Restricts modifying or placing interstitial content with Grounded Results or Search Suggestions."
+        "why": "The passage restricts modifying or placing interstitial content with Grounded Results or Search Suggestions."
       }
     },
     {
@@ -3277,7 +3520,7 @@
         "id": "P011",
         "relevant": false,
         "category": "not_relevant",
-        "why": "Defines Google Maps Data without addressing relevant topics."
+        "why": "The passage defines a term, Google Maps Data, without relating to relevant categories."
       }
     },
     {
@@ -3299,7 +3542,7 @@
         "id": "P012",
         "relevant": true,
         "category": "user_restriction",
-        "why": "Restricts modifying Google Maps Grounded Results or interspersing content."
+        "why": "The passage restricts modifying or placing interstitial content with Google Maps Grounded Results."
       }
     },
     {
@@ -3321,7 +3564,7 @@
         "id": "P013",
         "relevant": true,
         "category": "caveat",
-        "why": "Mentions potential for inaccurate or offensive content."
+        "why": "The passage mentions that the Services may provide inaccurate or offensive content."
       }
     },
     {
@@ -3343,7 +3586,7 @@
         "id": "P014",
         "relevant": true,
         "category": "caveat",
-        "why": "Advises discretion when using content provided by the Services."
+        "why": "The passage advises using discretion when relying on content provided by the Services."
       }
     },
     {
@@ -3365,7 +3608,7 @@
         "id": "P015",
         "relevant": true,
         "category": "training_data",
-        "why": "Mentions recitation reasons for response candidate content."
+        "why": "The passage mentions recitation reasons, related to training data."
       }
     },
     {
@@ -3387,7 +3630,7 @@
         "id": "P016",
         "relevant": true,
         "category": "training_data",
-        "why": "Mentions image generation stopping due to recitation."
+        "why": "The passage mentions image generation stopping due to recitation."
       }
     },
     {
@@ -3409,7 +3652,7 @@
         "id": "P017",
         "relevant": true,
         "category": "citations",
-        "why": "Mentions citation metadata."
+        "why": "The passage mentions citation metadata."
       }
     },
     {
@@ -3431,7 +3674,7 @@
         "id": "P018",
         "relevant": true,
         "category": "training_data",
-        "why": "Mentions recitation information for text in the content."
+        "why": "The passage mentions recitation information for text included in the content."
       }
     },
     {
@@ -3448,12 +3691,12 @@
       "quote_verified": true,
       "id": "P019",
       "document": "Gemini API reference: generateContent",
-      "judge_also_found": false,
+      "judge_also_found": true,
       "judge": {
         "id": "P019",
         "relevant": true,
         "category": "training_data",
-        "why": "Explains recitation from copyrighted material in training data."
+        "why": "The passage explains recitation as passages from copyrighted material in the training data."
       }
     },
     {
@@ -3475,7 +3718,7 @@
         "id": "P020",
         "relevant": false,
         "category": "not_relevant",
-        "why": "Mentions grounding metadata without addressing relevant topics."
+        "why": "The passage mentions grounding metadata without relating to relevant categories."
       }
     },
     {
@@ -3497,7 +3740,7 @@
         "id": "P021",
         "relevant": false,
         "category": "not_relevant",
-        "why": "It describes a parameter type without clear relation to citations or attribution."
+        "why": "It describes a parameter type without mentioning citations or sources."
       }
     },
     {
@@ -3518,8 +3761,8 @@
       "judge": {
         "id": "P022",
         "relevant": true,
-        "category": "citations",
-        "why": "It mentions a URI for attribution."
+        "category": "caveat",
+        "why": "It mentions attribution, which is related to citing sources."
       }
     },
     {
@@ -3541,7 +3784,7 @@
         "id": "P023",
         "relevant": false,
         "category": "not_relevant",
-        "why": "It describes a parameter type without clear relation to citations or attribution."
+        "why": "It describes a parameter type without mentioning citations or sources."
       }
     },
     {
@@ -3563,7 +3806,7 @@
         "id": "P024",
         "relevant": false,
         "category": "not_relevant",
-        "why": "It describes a parameter type without clear relation to citations or attribution."
+        "why": "It describes a parameter type without mentioning citations or sources."
       }
     },
     {
@@ -3584,8 +3827,8 @@
       "judge": {
         "id": "P025",
         "relevant": true,
-        "category": "citations",
-        "why": "It describes attribution of a response segment to a source."
+        "category": "caveat",
+        "why": "It describes attributed segments of the response."
       }
     },
     {
@@ -3602,12 +3845,12 @@
       "quote_verified": true,
       "id": "P026",
       "document": "Gemini API reference: generateContent",
-      "judge_also_found": true,
+      "judge_also_found": false,
       "judge": {
         "id": "P026",
         "relevant": true,
-        "category": "citations",
-        "why": "It describes a URI attributed as a source for a text portion."
+        "category": "caveat",
+        "why": "It describes a URI attributed as a source."
       }
     },
     {
@@ -3630,7 +3873,7 @@
         "id": "P027",
         "relevant": true,
         "category": "ip",
-        "why": "It mentions a license for a GitHub project used as a source."
+        "why": "It mentions a license for a GitHub project."
       }
     },
     {
@@ -3652,7 +3895,7 @@
         "id": "P028",
         "relevant": false,
         "category": "not_relevant",
-        "why": "It describes a parameter unrelated to citations or attribution."
+        "why": "It describes a parameter without mentioning citations or sources."
       }
     },
     {
@@ -3673,8 +3916,8 @@
       "judge": {
         "id": "P029",
         "relevant": true,
-        "category": "citations",
-        "why": "It describes providing more accurate answers by citing verifiable sources."
+        "category": "caveat",
+        "why": "It mentions citing verifiable sources to improve accuracy."
       }
     },
     {
@@ -3696,7 +3939,7 @@
         "id": "P030",
         "relevant": true,
         "category": "caveat",
-        "why": "It mentions reducing model hallucinations for factual accuracy."
+        "why": "It describes reducing model hallucinations by basing responses on real-world information."
       }
     },
     {
@@ -3740,7 +3983,7 @@
         "id": "P032",
         "relevant": true,
         "category": "model_behavior",
-        "why": "It describes the structure of the API's response with citations."
+        "why": "It describes the response including inline annotations with citations."
       }
     },
     {
@@ -3762,7 +4005,7 @@
         "id": "P033",
         "relevant": true,
         "category": "model_behavior",
-        "why": "It describes the inclusion of inline annotations with citations in the response."
+        "why": "It describes the model's text output including inline annotations."
       }
     },
     {
@@ -3783,7 +4026,7 @@
       "judge": {
         "id": "P034",
         "relevant": true,
-        "category": "citations",
+        "category": "caveat",
         "why": "It describes annotations providing citation information."
       }
     },
@@ -3801,7 +4044,7 @@
       "quote_verified": true,
       "id": "P035",
       "document": "Gemini API: Grounding with Google Search",
-      "judge_also_found": false,
+      "judge_also_found": true,
       "judge": {
         "id": "P035",
         "relevant": true,
@@ -3827,8 +4070,8 @@
       "judge": {
         "id": "P036",
         "relevant": true,
-        "category": "citations",
-        "why": "It describes annotations linking text segments to source URLs."
+        "category": "caveat",
+        "why": "It describes each url_citation annotation linking a text segment to a source URL."
       }
     },
     {
@@ -3850,7 +4093,7 @@
         "id": "P037",
         "relevant": true,
         "category": "model_behavior",
-        "why": "It describes using Grounding with Google Search in combination with another tool."
+        "why": "It describes grounding responses in both public web data and specific URLs."
       }
     },
     {
@@ -3872,7 +4115,7 @@
         "id": "P038",
         "relevant": true,
         "category": "model_behavior",
-        "why": "It describes the API returning inline annotations for displaying sources."
+        "why": "It describes the API returning inline url_citation annotations."
       }
     },
     {
@@ -3893,8 +4136,8 @@
       "judge": {
         "id": "P039",
         "relevant": true,
-        "category": "citations",
-        "why": "It describes annotations identifying cited parts of the text."
+        "category": "caveat",
+        "why": "It describes each annotation including start_index and end_index to identify cited text."
       }
     },
     {
@@ -3916,7 +4159,7 @@
         "id": "P040",
         "relevant": true,
         "category": "model_behavior",
-        "why": "It describes the output showing text followed by its citations."
+        "why": "It describes the output showing the text followed by its citations."
       }
     },
     {
@@ -3960,7 +4203,7 @@
         "id": "P042",
         "relevant": true,
         "category": "caveat",
-        "why": "The passage mentions that response metadata can omit queries that the model does not cite in the final answer, which relates to citation accuracy."
+        "why": "The passage mentions that response metadata can omit queries that the model does not cite in the final answer, which relates to the accuracy of citations."
       }
     },
     {
@@ -4048,7 +4291,7 @@
         "id": "P086",
         "relevant": true,
         "category": "measured_result",
-        "why": "The passage mentions evaluations of the model's honesty and tendency to provide accurate results."
+        "why": "The passage mentions an evaluation of the model's honesty, assessing its tendency to provide accurate and truthful results."
       }
     },
     {
@@ -4065,7 +4308,7 @@
       "quote_verified": true,
       "id": "P087",
       "document": "Claude Opus 4.6 System Card",
-      "judge_also_found": true,
+      "judge_also_found": false,
       "judge": {
         "id": "P087",
         "relevant": true,
@@ -4092,7 +4335,7 @@
         "id": "P088",
         "relevant": true,
         "category": "measured_result",
-        "why": "The passage mentions the model's weaknesses, including a tendency to provide inaccurate information."
+        "why": "The passage mentions an evaluation of the model's performance, including its tendency to suggest controversial methods and provide inaccurate information."
       }
     },
     {
@@ -4114,7 +4357,7 @@
         "id": "P089",
         "relevant": true,
         "category": "caveat",
-        "why": "The passage mentions the goal of avoiding hallucinations and making up claims without real-world evidence."
+        "why": "The passage mentions the goal of avoiding hallucinations, which relates to the accuracy of the model's output."
       }
     },
     {
@@ -4136,7 +4379,7 @@
         "id": "P090",
         "relevant": true,
         "category": "measured_result",
-        "why": "The passage mentions a primary metric for evaluating the model's performance, including correct and incorrect rates."
+        "why": "The passage mentions a primary metric for evaluating the model's performance, including its tendency to abstain from answering questions rather than guessing or hallucinating."
       }
     },
     {
@@ -4158,7 +4401,7 @@
         "id": "P091",
         "relevant": true,
         "category": "measured_result",
-        "why": "The passage mentions an evaluation of the model's performance, including human feedback and recognition of knowledge limitations."
+        "why": "The passage mentions an evaluation of the model's performance, including its ability to recognize the limitations of its knowledge."
       }
     },
     {
@@ -4180,7 +4423,7 @@
         "id": "P092",
         "relevant": true,
         "category": "measured_result",
-        "why": "The passage mentions the model's willingness to express uncertainty rather than hallucinate."
+        "why": "The passage mentions an evaluation of the model's performance, including its willingness to express uncertainty rather than hallucinate."
       }
     },
     {
@@ -4202,7 +4445,7 @@
         "id": "P093",
         "relevant": true,
         "category": "measured_result",
-        "why": "The passage mentions an evaluation of the model's performance, including a stronger variant of the evaluation."
+        "why": "The passage mentions an evaluation of the model's performance, including its ability to withstand adversarial pressure."
       }
     },
     {
@@ -4224,7 +4467,7 @@
         "id": "P094",
         "relevant": true,
         "category": "measured_result",
-        "why": "The passage mentions an evaluation of the model's performance, including access to internal communication and knowledge-management tools."
+        "why": "The passage mentions an evaluation of the model's performance, including its access to internal communication and knowledge-management tools."
       }
     },
     {
@@ -4246,7 +4489,7 @@
         "id": "P095",
         "relevant": true,
         "category": "measured_result",
-        "why": "The passage mentions a reduction in the rate of hallucinations and misrepresentations."
+        "why": "The passage mentions an evaluation of the model's performance, including a reduction in hallucinations and misrepresentations."
       }
     },
     {
@@ -4269,7 +4512,7 @@
         "id": "P096",
         "relevant": true,
         "category": "measured_result",
-        "why": "The passage mentions an evaluation of the model's honesty and instruction following."
+        "why": "The passage mentions an evaluation of the model's honesty, including its ability to ground claims in actual tool output."
       }
     },
     {
@@ -4291,7 +4534,7 @@
         "id": "P097",
         "relevant": true,
         "category": "measured_result",
-        "why": "The passage mentions an evaluation of the model's output using an attribution graph method."
+        "why": "The passage mentions an evaluation of the model's performance, including the use of attribution graphs to diagnose concerning behaviors."
       }
     },
     {
@@ -4313,7 +4556,7 @@
         "id": "P098",
         "relevant": true,
         "category": "measured_result",
-        "why": "The passage mentions an evaluation of the model's behavior, including misrepresentation of tool results."
+        "why": "The passage mentions an evaluation of the model's performance, including its tendency to misrepresent tool results."
       }
     },
     {
@@ -4335,7 +4578,7 @@
         "id": "P099",
         "relevant": true,
         "category": "measured_result",
-        "why": "The passage mentions an evaluation of the model's behavior, including hallucinations about alignment faking scenarios."
+        "why": "The passage mentions an evaluation of the model's performance, including its tendency to hallucinate information from fictional scenarios."
       }
     },
     {
@@ -4357,7 +4600,7 @@
         "id": "P100",
         "relevant": true,
         "category": "measured_result",
-        "why": "The passage mentions an evaluation of the model's behavior, including hallucinations on specific prompts."
+        "why": "The passage mentions an evaluation of the model's performance, including its tendency to hallucinate on certain prompts."
       }
     },
     {
@@ -4374,7 +4617,7 @@
       "quote_verified": true,
       "id": "P101",
       "document": "Claude Opus 4.6 System Card",
-      "judge_also_found": true,
+      "judge_also_found": false,
       "judge": {
         "id": "P101",
         "relevant": true,
@@ -4684,7 +4927,7 @@
       "quote_verified": true,
       "id": "P115",
       "document": "Claude's Constitution",
-      "judge_also_found": true,
+      "judge_also_found": false,
       "judge": {
         "id": "P115",
         "relevant": true,
@@ -4838,7 +5081,7 @@
       "quote_verified": true,
       "id": "P122",
       "document": "Anthropic Commercial Terms of Service",
-      "judge_also_found": true,
+      "judge_also_found": false,
       "judge": {
         "id": "P122",
         "relevant": true,
@@ -5256,7 +5499,7 @@
       "quote_verified": true,
       "id": "P141",
       "document": "Claude API docs: Citations",
-      "judge_also_found": true,
+      "judge_also_found": false,
       "judge": {
         "id": "P141",
         "relevant": true,
@@ -5393,7 +5636,7 @@
         "id": "P147",
         "relevant": true,
         "category": "model_behavior",
-        "why": "Describes the cited_text field"
+        "why": "Describes the purpose of the `cited_text` field"
       }
     },
     {
@@ -5415,7 +5658,7 @@
         "id": "P148",
         "relevant": true,
         "category": "model_behavior",
-        "why": "Describes input token counting for cited_text"
+        "why": "Describes how `cited_text` is handled in subsequent conversation turns"
       }
     },
     {
@@ -5437,7 +5680,7 @@
         "id": "P149",
         "relevant": true,
         "category": "user_restriction",
-        "why": "Describes error condition for enabling citations with output format parameter"
+        "why": "Describes error caused by enabling citations with certain output formats"
       }
     },
     {
@@ -5525,7 +5768,7 @@
         "id": "P153",
         "relevant": true,
         "category": "model_behavior",
-        "why": "Describes chunking behavior for citations"
+        "why": "Describes how the API handles text blocks for citation"
       }
     },
     {

@@ -1,17 +1,17 @@
 key,provider,document,url,in_scope,document_date,retrieved_utc,sha256,passages
-g_model_card,Gemini,Gemini 3 Pro Model Card,(attached PDF; add public URL),True,,2026-11-30T14:32:06+00:00,9a1734bc3aa310691772d1756990b01383dc7732d4f9cb0a2888e2e06a7f84d8,1
-g_prohibited_use,Gemini,Google Generative AI Prohibited Use Policy,https://policies.google.com/terms/generative-ai/use-policy,True,"December 17, 2024",2026-11-30T00:21:48+00:00,d596940b584f659351f3806bf1f7ed1983011ff108360328add180c3a11820e7,1
-g_api_terms,Gemini,Gemini API Additional Terms of Service,https://ai.google.dev/gemini-api/terms,True,"March 23, 2026",2026-11-30T14:47:32+00:00,3c5a5ed75bfbb6095e1db553fc5ac12c2f378896b41fc18e9897573ca5001afe,12
-g_api_reference,Gemini,Gemini API reference: generateContent,https://ai.google.dev/api/generate-content,True,,2026-11-30T14:47:32+00:00,829dabb8cb4b90bcbff71c53197ba8d834fc5dfb136294eaa9a1364a1b39a215,14
-g_grounding,Gemini,Gemini API: Grounding with Google Search,https://ai.google.dev/gemini-api/docs/google-search,True,,2026-11-30T00:21:50+00:00,9951335035edb68a60f26eb56c1f55657a3fe9b59cccba4caaed26967e583e31,14
-g_fsf,Gemini,Google DeepMind Frontier Safety Framework v3,(attached PDF; add public URL),True,,2026-11-30T14:32:06+00:00,87ebf40b747b98468226b2198442b45ff54854975f6e9882d9ece2d009082fe5,2
-g_fsf_report,Gemini,Gemini 3 Pro Frontier Safety Framework Report,(attached PDF; add public URL),True,,2026-11-30T00:21:50+00:00,0b093ee5fc80e30fa5b46e6aa9a853c6dd3f308656e9c9a346724e108e620e46,1
-g_app_sources,Gemini,Gemini Apps Help: View related sources,https://support.google.com/gemini/answer/14143489,False,,2026-11-30T00:21:51+00:00,8cef808bd06bf4d73a4a6a7392aa4ea7e8236717bfb7857013a27a5134902327,7
-g_cloud_terms,Gemini,Google Cloud Service Specific Terms (s.20 Generative AI),https://cloud.google.com/terms/service-terms,False,,2026-11-30T14:39:58+00:00,1539adc027ed82ea2d2965933b7d615dac3a779a1e7368e5b6c29066541f466f,33
-c_system_card,Claude,Claude Opus 4.6 System Card,https://anthropic.com/claude-opus-4-6-system-card,True,,2026-11-30T14:40:00+00:00,4db67c6b6aea0a87e7f8a784b83fc05a0f1a61a3e87615fe7956e3486b951b3c,22
-c_usage_policy,Claude,Anthropic Usage Policy,https://www.anthropic.com/legal/aup,True,,2026-11-30T00:21:53+00:00,22b494de1feef614eb65ea5d01d7124922f77affe9f48e9b8a154954196a6a26,6
-c_constitution,Claude,Claude's Constitution,https://www.anthropic.com/constitution,True,,2026-11-30T03:45:23+00:00,9ace0311edf0c16cc281042a198dcdd8512d4418c91aeb48facd90d1c588412a,5
-c_commercial_terms,Claude,Anthropic Commercial Terms of Service,https://www.anthropic.com/legal/commercial-terms,True,,2026-11-30T00:21:53+00:00,5356d93fe900cb00e815c1d15cde7cbe24e5b532e81961172610718921e695c1,13
-c_citations_docs,Claude,Claude API docs: Citations,https://platform.claude.com/docs/en/build-with-claude/citations,True,,2026-11-30T00:21:54+00:00,73517eeec720ca5c799463288659b296232d5470b55bf9efe4c8252a03f8cc96,23
-c_rsp,Claude,Anthropic Responsible Scaling Policy,https://www.anthropic.com/rsp,True,,2026-11-30T00:21:54+00:00,74e4c421eaaff7ef30ec56fde636a2abd0975976dba53cf2fd72a650fe404873,0
-c_credit_terms,Claude,Anthropic Supplemental Credit Terms,https://www.anthropic.com/legal/credit-terms,False,,2026-11-30T00:21:54+00:00,24d04679e04c01bf264656a6941e35e3a039f7b5558b68af93b0dd21f8206a1b,0
+g_model_card,Gemini,Gemini 3 Pro Model Card,(attached PDF; add public URL),True,,2026-12-01T23:00:35+00:00,9a1734bc3aa310691772d1756990b01383dc7732d4f9cb0a2888e2e06a7f84d8,1
+g_prohibited_use,Gemini,Google Generative AI Prohibited Use Policy,https://policies.google.com/terms/generative-ai/use-policy,True,"December 17, 2024",2026-12-01T23:00:35+00:00,ee1a1a5678ece4c51f007e1ad1df0fc61d4a4cf97bbdf5491169985508bfb8d0,1
+g_api_terms,Gemini,Gemini API Additional Terms of Service,https://ai.google.dev/gemini-api/terms,True,"March 23, 2026",2026-12-01T23:00:35+00:00,453018b7027c13870c33f40854cf8bea2c84f8f361ece3a0af4e4ec8ea100f12,12
+g_api_reference,Gemini,Gemini API reference: generateContent,https://ai.google.dev/api/generate-content,True,,2026-12-01T23:00:35+00:00,37898002a3cd8172ca02d91670499c8d774bdb5ace1e34bd616abf1f34109c75,14
+g_grounding,Gemini,Gemini API: Grounding with Google Search,https://ai.google.dev/gemini-api/docs/google-search,True,,2026-12-01T23:00:35+00:00,56aadbccc5d6c78508745a181b354a887f99844c83d86076af76e22c3f0766ee,14
+g_fsf,Gemini,Google DeepMind Frontier Safety Framework v3,(attached PDF; add public URL),True,,2026-12-01T23:00:35+00:00,87ebf40b747b98468226b2198442b45ff54854975f6e9882d9ece2d009082fe5,2
+g_fsf_report,Gemini,Gemini 3 Pro Frontier Safety Framework Report,(attached PDF; add public URL),True,,2026-12-01T23:00:35+00:00,0b093ee5fc80e30fa5b46e6aa9a853c6dd3f308656e9c9a346724e108e620e46,1
+g_app_sources,Gemini,Gemini Apps Help: View related sources,https://support.google.com/gemini/answer/14143489,False,,2026-12-01T23:00:35+00:00,7fb026150fd2efc46bfe860ade8358fd32d74af032d5e2d46c9c5197bdf2e377,7
+g_cloud_terms,Gemini,Google Cloud Service Specific Terms (s.20 Generative AI),https://cloud.google.com/terms/service-terms,False,,2026-12-01T23:00:35+00:00,741fb061f0ea602e83078a3864bb1484448575a313bde48dc85db536ca3d15e6,33
+c_system_card,Claude,Claude Opus 4.6 System Card,https://anthropic.com/claude-opus-4-6-system-card,True,,2026-12-01T23:00:35+00:00,4db67c6b6aea0a87e7f8a784b83fc05a0f1a61a3e87615fe7956e3486b951b3c,22
+c_usage_policy,Claude,Anthropic Usage Policy,https://www.anthropic.com/legal/aup,True,,2026-12-01T23:00:35+00:00,22b494de1feef614eb65ea5d01d7124922f77affe9f48e9b8a154954196a6a26,6
+c_constitution,Claude,Claude's Constitution,https://www.anthropic.com/constitution,True,,2026-12-01T23:00:35+00:00,9ace0311edf0c16cc281042a198dcdd8512d4418c91aeb48facd90d1c588412a,5
+c_commercial_terms,Claude,Anthropic Commercial Terms of Service,https://www.anthropic.com/legal/commercial-terms,True,,2026-12-01T23:00:35+00:00,5356d93fe900cb00e815c1d15cde7cbe24e5b532e81961172610718921e695c1,13
+c_citations_docs,Claude,Claude API docs: Citations,https://platform.claude.com/docs/en/build-with-claude/citations,True,,2026-12-01T23:00:35+00:00,846b46a300d240be609010ab08ad9c2f4fe815de872bfb393ef6e3d1cf3df56a,23
+c_rsp,Claude,Anthropic Responsible Scaling Policy,https://www.anthropic.com/rsp,True,,2026-12-01T23:00:35+00:00,74e4c421eaaff7ef30ec56fde636a2abd0975976dba53cf2fd72a650fe404873,0
+c_credit_terms,Claude,Anthropic Supplemental Credit Terms,https://www.anthropic.com/legal/credit-terms,False,,2026-12-01T23:00:35+00:00,24d04679e04c01bf264656a6941e35e3a039f7b5558b68af93b0dd21f8206a1b,0

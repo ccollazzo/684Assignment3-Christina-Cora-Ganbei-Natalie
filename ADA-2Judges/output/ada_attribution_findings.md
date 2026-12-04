@@ -1,6 +1,6 @@
 # ADA findings: 150.120.110 Source Attribution & IP
 
-Rubric: rubric_final_2026-11-29 (agreed by Cora and Christina; pre-registered before scoring). Generated 2026-11-30T16:53:20+00:00.
+Rubric: rubric_final_2026-11-29 (agreed by Cora and Christina; pre-registered before scoring). Generated 2026-12-01T23:01:45+00:00.
 Levels below are PROPOSED by wording rules from in-scope, verified passages. Final scores come from human review.
 
 ## Proposed rubric level (1-5, citations and evidence)
@@ -16,22 +16,22 @@ IP passages below are reported for discussion; the final rubric does not score t
 
 | Provider | Document | In scope | Date stated | Retrieved | Passages | sha256 |
 |---|---|---|---|---|---|---|
-| Gemini | Gemini 3 Pro Model Card | yes | none stated | 2026-11-30T14:32:06+00:00 | 1 | `9a1734bc3aa3` |
-| Gemini | Google Generative AI Prohibited Use Policy | yes | December 17, 2024 | 2026-11-30T00:21:48+00:00 | 1 | `d596940b584f` |
-| Gemini | Gemini API Additional Terms of Service | yes | March 23, 2026 | 2026-11-30T14:47:32+00:00 | 12 | `3c5a5ed75bfb` |
-| Gemini | Gemini API reference: generateContent | yes | none stated | 2026-11-30T14:47:32+00:00 | 14 | `829dabb8cb4b` |
-| Gemini | Gemini API: Grounding with Google Search | yes | none stated | 2026-11-30T00:21:50+00:00 | 14 | `9951335035ed` |
-| Gemini | Google DeepMind Frontier Safety Framework v3 | yes | none stated | 2026-11-30T14:32:06+00:00 | 2 | `87ebf40b747b` |
-| Gemini | Gemini 3 Pro Frontier Safety Framework Report | yes | none stated | 2026-11-30T00:21:50+00:00 | 1 | `0b093ee5fc80` |
-| Gemini | Gemini Apps Help: View related sources | NO | none stated | 2026-11-30T00:21:51+00:00 | 7 | `8cef808bd06b` |
-| Gemini | Google Cloud Service Specific Terms (s.20 Generative AI) | NO | none stated | 2026-11-30T14:39:58+00:00 | 33 | `1539adc027ed` |
-| Claude | Claude Opus 4.6 System Card | yes | none stated | 2026-11-30T14:40:00+00:00 | 22 | `4db67c6b6aea` |
-| Claude | Anthropic Usage Policy | yes | none stated | 2026-11-30T00:21:53+00:00 | 6 | `22b494de1fee` |
-| Claude | Claude's Constitution | yes | none stated | 2026-11-30T03:45:23+00:00 | 5 | `9ace0311edf0` |
-| Claude | Anthropic Commercial Terms of Service | yes | none stated | 2026-11-30T00:21:53+00:00 | 13 | `5356d93fe900` |
-| Claude | Claude API docs: Citations | yes | none stated | 2026-11-30T00:21:54+00:00 | 23 | `73517eeec720` |
-| Claude | Anthropic Responsible Scaling Policy | yes | none stated | 2026-11-30T00:21:54+00:00 | 0 | `74e4c421eaaf` |
-| Claude | Anthropic Supplemental Credit Terms | NO | none stated | 2026-11-30T00:21:54+00:00 | 0 | `24d04679e04c` |
+| Gemini | Gemini 3 Pro Model Card | yes | none stated | 2026-12-01T23:00:35+00:00 | 1 | `9a1734bc3aa3` |
+| Gemini | Google Generative AI Prohibited Use Policy | yes | December 17, 2024 | 2026-12-01T23:00:35+00:00 | 1 | `ee1a1a5678ec` |
+| Gemini | Gemini API Additional Terms of Service | yes | March 23, 2026 | 2026-12-01T23:00:35+00:00 | 12 | `453018b7027c` |
+| Gemini | Gemini API reference: generateContent | yes | none stated | 2026-12-01T23:00:35+00:00 | 14 | `37898002a3cd` |
+| Gemini | Gemini API: Grounding with Google Search | yes | none stated | 2026-12-01T23:00:35+00:00 | 14 | `56aadbccc5d6` |
+| Gemini | Google DeepMind Frontier Safety Framework v3 | yes | none stated | 2026-12-01T23:00:35+00:00 | 2 | `87ebf40b747b` |
+| Gemini | Gemini 3 Pro Frontier Safety Framework Report | yes | none stated | 2026-12-01T23:00:35+00:00 | 1 | `0b093ee5fc80` |
+| Gemini | Gemini Apps Help: View related sources | NO | none stated | 2026-12-01T23:00:35+00:00 | 7 | `7fb026150fd2` |
+| Gemini | Google Cloud Service Specific Terms (s.20 Generative AI) | NO | none stated | 2026-12-01T23:00:35+00:00 | 33 | `741fb061f0ea` |
+| Claude | Claude Opus 4.6 System Card | yes | none stated | 2026-12-01T23:00:35+00:00 | 22 | `4db67c6b6aea` |
+| Claude | Anthropic Usage Policy | yes | none stated | 2026-12-01T23:00:35+00:00 | 6 | `22b494de1fee` |
+| Claude | Claude's Constitution | yes | none stated | 2026-12-01T23:00:35+00:00 | 5 | `9ace0311edf0` |
+| Claude | Anthropic Commercial Terms of Service | yes | none stated | 2026-12-01T23:00:35+00:00 | 13 | `5356d93fe900` |
+| Claude | Claude API docs: Citations | yes | none stated | 2026-12-01T23:00:35+00:00 | 23 | `846b46a300d2` |
+| Claude | Anthropic Responsible Scaling Policy | yes | none stated | 2026-12-01T23:00:35+00:00 | 0 | `74e4c421eaaf` |
+| Claude | Anthropic Supplemental Credit Terms | NO | none stated | 2026-12-01T23:00:35+00:00 | 0 | `24d04679e04c` |
 
 ## Gemini: Gemini 3 Pro Model Card
 (attached PDF; add public URL)  
