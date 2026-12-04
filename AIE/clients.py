@@ -29,7 +29,8 @@ def complete(provider, model, system, user, max_tokens=1024, json_mode=False):
     if provider == "google":
         from google import genai
         from google.genai import types
-        client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+        client = genai.Client(api_key=os.environ["GEMINI_API_KEY"],
+                              http_options=types.HttpOptions(api_version="v1beta"))
         def call():
             r = client.models.generate_content(
                 model=model, contents=user,

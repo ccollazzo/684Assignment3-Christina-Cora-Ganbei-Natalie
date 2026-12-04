@@ -1,4 +1,4 @@
-"""Step 2: grade every answer with the judge, twice (run 1 and run 2).
+"""Step 2: grade every answer with the judgemodel, twice (run 1 and run 2).
 
     python judge.py
 
